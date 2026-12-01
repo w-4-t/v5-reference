@@ -1,0 +1,1 @@
+Discipline SVG badges: vampire-toolkit, https://github.com/pgarriga/vampire-toolkit. Existing traced clan-sheet assets. Thin-Blood Alchemy uses the toolkit’s custom flask badge. Embedded in index.html for offline use.

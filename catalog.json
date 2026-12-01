@@ -1162,7 +1162,7 @@
   {
     "id": "blood-walk",
     "name": "Blood Walk",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 1,
     "kind": "Ritual",
     "source": "Corebook, p. 276"
@@ -1170,7 +1170,7 @@
   {
     "id": "clinging-of-the-insect",
     "name": "Clinging of the Insect",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 1,
     "kind": "Ritual",
     "source": "Corebook, p. 276"
@@ -1178,7 +1178,7 @@
   {
     "id": "craft-bloodstone",
     "name": "Craft Bloodstone",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 1,
     "kind": "Ritual",
     "source": "Corebook, p. 276"
@@ -1186,7 +1186,7 @@
   {
     "id": "wake-with-evenings-freshness",
     "name": "Wake With Evening’s Freshness",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 1,
     "kind": "Ritual",
     "source": "Corebook, p. 276-277 (PDF 278-279)."
@@ -1194,7 +1194,7 @@
   {
     "id": "ward-against-ghouls",
     "name": "Ward Against Ghouls",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 1,
     "kind": "Ritual",
     "source": "Corebook, p. 277 (PDF 279)."
@@ -1202,7 +1202,7 @@
   {
     "id": "douse-the-fear",
     "name": "Douse The Fear",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 1,
     "kind": "Ritual",
     "source": "Players Guide, p. 99 (PDF 101)."
@@ -1210,7 +1210,7 @@
   {
     "id": "seal-the-brand",
     "name": "Seal The Brand",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 1,
     "kind": "Ritual",
     "source": "Players Guide, p. 99-100 (PDF 101-102)."
@@ -1218,7 +1218,7 @@
   {
     "id": "communicate-with-kindred-sire",
     "name": "Communicate With Kindred Sire",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 2,
     "kind": "Ritual",
     "source": "Corebook, p. 277 (PDF 279)."
@@ -1226,7 +1226,7 @@
   {
     "id": "eyes-of-babel",
     "name": "Eyes Of Babel",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 2,
     "kind": "Ritual",
     "source": "Corebook, p. 277 (PDF 279)."
@@ -1234,7 +1234,7 @@
   {
     "id": "illuminate-the-trail-of-prey",
     "name": "Illuminate The Trail Of Prey",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 2,
     "kind": "Ritual",
     "source": "Corebook, p. 277 (PDF 279)."
@@ -1242,7 +1242,7 @@
   {
     "id": "truth-of-blood",
     "name": "Truth Of Blood",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 2,
     "kind": "Ritual",
     "source": "Corebook, p. 277-278 (PDF 279-280)."
@@ -1250,7 +1250,7 @@
   {
     "id": "ward-against-spirits",
     "name": "Ward Against Spirits",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 2,
     "kind": "Ritual",
     "source": "Corebook, p. 278 (PDF 280)."
@@ -1258,7 +1258,7 @@
   {
     "id": "warding-circle-against-ghouls",
     "name": "Warding Circle Against Ghouls",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 2,
     "kind": "Ritual",
     "source": "Corebook, p. 278 (PDF 280)."
@@ -1266,7 +1266,7 @@
   {
     "id": "as-fog-on-water",
     "name": "As Fog On Water",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 2,
     "kind": "Ritual",
     "source": "Players Guide, p. 100 (PDF 102)."
@@ -1274,7 +1274,7 @@
   {
     "id": "calix-secretus",
     "name": "Calix Secretus",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 2,
     "kind": "Ritual",
     "source": "Players Guide, p. 100 (PDF 102)."
@@ -1282,7 +1282,7 @@
   {
     "id": "soporific-touch",
     "name": "Soporific Touch",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 2,
     "kind": "Ritual",
     "source": "Players Guide, p. 100 (PDF 102)."
@@ -1290,7 +1290,7 @@
   {
     "id": "dagons-call",
     "name": "Dagon’s Call",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 3,
     "kind": "Ritual",
     "source": "Corebook, p. 278 (PDF 280)."
@@ -1298,7 +1298,7 @@
   {
     "id": "deflection-of-wooden-doom",
     "name": "Deflection Of Wooden Doom",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 3,
     "kind": "Ritual",
     "source": "Corebook, p. 278 (PDF 280)."
@@ -1306,7 +1306,7 @@
   {
     "id": "essence-of-air",
     "name": "Essence Of Air",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 3,
     "kind": "Ritual",
     "source": "Corebook, p. 278-279 (PDF 280-281)."
@@ -1314,7 +1314,7 @@
   {
     "id": "firewalker",
     "name": "Firewalker",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 3,
     "kind": "Ritual",
     "source": "Corebook, p. 279 (PDF 281)."
@@ -1322,7 +1322,7 @@
   {
     "id": "ward-against-lupines",
     "name": "Ward Against Lupines",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 3,
     "kind": "Ritual",
     "source": "Corebook, p. 279 (PDF 281)."
@@ -1330,7 +1330,7 @@
   {
     "id": "warding-circle-against-spirits",
     "name": "Warding Circle Against Spirits",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 3,
     "kind": "Ritual",
     "source": "Corebook, p. 279 (PDF 281)."
@@ -1338,7 +1338,7 @@
   {
     "id": "fire-in-the-blood",
     "name": "Fire In The Blood",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 3,
     "kind": "Ritual",
     "source": "Players Guide, p. 100-101 (PDF 102-103)."
@@ -1346,7 +1346,7 @@
   {
     "id": "one-with-the-blade",
     "name": "One With The Blade",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 3,
     "kind": "Ritual",
     "source": "Players Guide, p. 101 (PDF 103)."
@@ -1354,7 +1354,7 @@
   {
     "id": "defense-of-the-sacred-haven",
     "name": "Defense Of The Sacred Haven",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 4,
     "kind": "Ritual",
     "source": "Corebook, p. 279 (PDF 281)."
@@ -1362,7 +1362,7 @@
   {
     "id": "eyes-of-the-nighthawk",
     "name": "Eyes Of The Nighthawk",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 4,
     "kind": "Ritual",
     "source": "Corebook, p. 279-280 (PDF 281-282)."
@@ -1370,7 +1370,7 @@
   {
     "id": "incorporeal-passage",
     "name": "Incorporeal Passage",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 4,
     "kind": "Ritual",
     "source": "Corebook, p. 280 (PDF 282)."
@@ -1378,7 +1378,7 @@
   {
     "id": "ward-against-cainites",
     "name": "Ward Against Cainites",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 4,
     "kind": "Ritual",
     "source": "Corebook, p. 280 (PDF 282)."
@@ -1386,7 +1386,7 @@
   {
     "id": "warding-circle-against-lupines",
     "name": "Warding Circle Against Lupines",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 4,
     "kind": "Ritual",
     "source": "Corebook, p. 280 (PDF 282)."
@@ -1394,7 +1394,7 @@
   {
     "id": "feast-of-ashes",
     "name": "Feast Of Ashes",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 4,
     "kind": "Ritual",
     "source": "Players Guide, p. 101 (PDF 103)."
@@ -1402,7 +1402,7 @@
   {
     "id": "guided-memory",
     "name": "Guided Memory",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 4,
     "kind": "Ritual",
     "source": "Players Guide, p. 101-102 (PDF 103-104)."
@@ -1410,7 +1410,7 @@
   {
     "id": "invisible-chains-of-binding",
     "name": "Invisible Chains Of Binding",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 4,
     "kind": "Ritual",
     "source": "Players Guide, p. 102 (PDF 104)."
@@ -1418,7 +1418,7 @@
   {
     "id": "escape-to-true-sanctuary",
     "name": "Escape To True Sanctuary",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 5,
     "kind": "Ritual",
     "source": "Corebook, p. 280-281 (PDF 282-283)."
@@ -1426,7 +1426,7 @@
   {
     "id": "heart-of-stone",
     "name": "Heart Of Stone",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 5,
     "kind": "Ritual",
     "source": "Corebook, p. 281 (PDF 283)."
@@ -1434,7 +1434,7 @@
   {
     "id": "shaft-of-belated-dissolution",
     "name": "Shaft Of Belated Dissolution",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 5,
     "kind": "Ritual",
     "source": "Corebook, p. 281-282 (PDF 283-284)."
@@ -1442,7 +1442,7 @@
   {
     "id": "warding-circle-against-cainites",
     "name": "Warding Circle Against Cainites",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 5,
     "kind": "Ritual",
     "source": "Corebook, p. 282 (PDF 284)."
@@ -1450,7 +1450,7 @@
   {
     "id": "antebrachia-ignium",
     "name": "Antebrachia Ignium",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 5,
     "kind": "Ritual",
     "source": "Players Guide, p. 102-103 (PDF 104-105)."
@@ -1458,7 +1458,7 @@
   {
     "id": "dominion",
     "name": "Dominion",
-    "discipline": "Blood Sorcery",
+    "discipline": "Blood Sorcery Rituals",
     "level": 5,
     "kind": "Ritual",
     "source": "Players Guide, p. 103 (PDF 105)."
@@ -1466,7 +1466,7 @@
   {
     "id": "the-gift-of-false-life",
     "name": "The Gift Of False Life",
-    "discipline": "Oblivion",
+    "discipline": "Oblivion Ceremony",
     "level": 1,
     "kind": "Ceremony",
     "source": "Players Guide, p. 92 (PDF 94)."
@@ -1474,7 +1474,7 @@
   {
     "id": "summon-spirit",
     "name": "Summon Spirit",
-    "discipline": "Oblivion",
+    "discipline": "Oblivion Ceremony",
     "level": 1,
     "kind": "Ceremony",
     "source": "Players Guide, p. 92-93 (PDF 94-95)."
@@ -1482,7 +1482,7 @@
   {
     "id": "awaken-the-homuncular-servant",
     "name": "Awaken The Homuncular Servant",
-    "discipline": "Oblivion",
+    "discipline": "Oblivion Ceremony",
     "level": 2,
     "kind": "Ceremony",
     "source": "Players Guide, p. 93 (PDF 95)."
@@ -1490,7 +1490,7 @@
   {
     "id": "compel-spirit",
     "name": "Compel Spirit",
-    "discipline": "Oblivion",
+    "discipline": "Oblivion Ceremony",
     "level": 2,
     "kind": "Ceremony",
     "source": "Players Guide, p. 94 (PDF 96)."
@@ -1498,7 +1498,7 @@
   {
     "id": "host-spirit",
     "name": "Host Spirit",
-    "discipline": "Oblivion",
+    "discipline": "Oblivion Ceremony",
     "level": 3,
     "kind": "Ceremony",
     "source": "Players Guide, p. 94-95 (PDF 96-97)."
@@ -1506,7 +1506,7 @@
   {
     "id": "shambling-hordes",
     "name": "Shambling Hordes",
-    "discipline": "Oblivion",
+    "discipline": "Oblivion Ceremony",
     "level": 3,
     "kind": "Ceremony",
     "source": "Players Guide, p. 95-96 (PDF 97-98)."
@@ -1514,7 +1514,7 @@
   {
     "id": "bind-the-spirit",
     "name": "Bind The Spirit",
-    "discipline": "Oblivion",
+    "discipline": "Oblivion Ceremony",
     "level": 4,
     "kind": "Ceremony",
     "source": "Players Guide, p. 96 (PDF 98)."
@@ -1522,7 +1522,7 @@
   {
     "id": "split-the-veil",
     "name": "Split The Veil",
-    "discipline": "Oblivion",
+    "discipline": "Oblivion Ceremony",
     "level": 4,
     "kind": "Ceremony",
     "source": "Players Guide, p. 96-97 (PDF 98-99)."
@@ -1530,7 +1530,7 @@
   {
     "id": "lazarene-blessing",
     "name": "Lazarene Blessing",
-    "discipline": "Oblivion",
+    "discipline": "Oblivion Ceremony",
     "level": 5,
     "kind": "Ceremony",
     "source": "Players Guide, p. 97-98 (PDF 99-100)."
