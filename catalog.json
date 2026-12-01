@@ -1,0 +1,1674 @@
+[
+  {
+    "id": "bond-famulus",
+    "name": "Bond Famulus",
+    "discipline": "Animalism",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 245 (PDF 247)."
+  },
+  {
+    "id": "sense-the-beast",
+    "name": "Sense The Beast",
+    "discipline": "Animalism",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 245 (PDF 247)."
+  },
+  {
+    "id": "feral-whispers",
+    "name": "Feral Whispers",
+    "discipline": "Animalism",
+    "level": 2,
+    "kind": "Power",
+    "source": "Corebook, p. 245-246 (PDF 247-248)."
+  },
+  {
+    "id": "animal-messenger",
+    "name": "Animal Messenger",
+    "discipline": "Animalism",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 69 (PDF 71)."
+  },
+  {
+    "id": "animal-succulence",
+    "name": "Animal Succulence",
+    "discipline": "Animalism",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 246 (PDF 248)."
+  },
+  {
+    "id": "quell-the-beast",
+    "name": "Quell The Beast",
+    "discipline": "Animalism",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 246 (PDF 248)."
+  },
+  {
+    "id": "unliving-hive",
+    "name": "Unliving Hive",
+    "discipline": "Animalism",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 246–247"
+  },
+  {
+    "id": "messengers-command",
+    "name": "Messenger’s Command",
+    "discipline": "Animalism",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 69 (PDF 71)."
+  },
+  {
+    "id": "plague-of-beasts",
+    "name": "Plague Of Beasts",
+    "discipline": "Animalism",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 69 (PDF 71)."
+  },
+  {
+    "id": "subsume-the-spirit",
+    "name": "Subsume The Spirit",
+    "discipline": "Animalism",
+    "level": 4,
+    "kind": "Power",
+    "source": "Corebook, p. 247 (PDF 249)."
+  },
+  {
+    "id": "sway-the-flock",
+    "name": "Sway The Flock",
+    "discipline": "Animalism",
+    "level": 4,
+    "kind": "Power",
+    "source": "Players Guide, p. 69-70 (PDF 71-72)."
+  },
+  {
+    "id": "animal-dominion",
+    "name": "Animal Dominion",
+    "discipline": "Animalism",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 247 (PDF 249)."
+  },
+  {
+    "id": "drawing-out-the-beast",
+    "name": "Drawing Out The Beast",
+    "discipline": "Animalism",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 247-248 (PDF 249-250)."
+  },
+  {
+    "id": "coax-the-bestial-temper",
+    "name": "Coax The Bestial Temper",
+    "discipline": "Animalism",
+    "level": 5,
+    "kind": "Power",
+    "source": "Players Guide, p. 70 (PDF 72)."
+  },
+  {
+    "id": "heightened-senses",
+    "name": "Heightened Senses",
+    "discipline": "Auspex",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 249 (PDF 251)."
+  },
+  {
+    "id": "sense-the-unseen",
+    "name": "Sense The Unseen",
+    "discipline": "Auspex",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 249 (PDF 251)."
+  },
+  {
+    "id": "premonition",
+    "name": "Premonition",
+    "discipline": "Auspex",
+    "level": 2,
+    "kind": "Power",
+    "source": "Corebook, p. 249 (PDF 251)."
+  },
+  {
+    "id": "panacea",
+    "name": "Panacea",
+    "discipline": "Auspex",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 70 (PDF 72)."
+  },
+  {
+    "id": "reveal-temperament",
+    "name": "Reveal Temperament",
+    "discipline": "Auspex",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 70-71 (PDF 72-73)."
+  },
+  {
+    "id": "scry-the-soul",
+    "name": "Scry The Soul",
+    "discipline": "Auspex",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 250 (PDF 252)."
+  },
+  {
+    "id": "share-the-senses",
+    "name": "Share The Senses",
+    "discipline": "Auspex",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 250 (PDF 252)."
+  },
+  {
+    "id": "fatal-flaw",
+    "name": "Fatal Flaw",
+    "discipline": "Auspex",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 71 (PDF 73)."
+  },
+  {
+    "id": "spirits-touch",
+    "name": "Spirit’s Touch",
+    "discipline": "Auspex",
+    "level": 4,
+    "kind": "Power",
+    "source": "Corebook, p. 250-251 (PDF 252-253)."
+  },
+  {
+    "id": "clairvoyance",
+    "name": "Clairvoyance",
+    "discipline": "Auspex",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 251 (PDF 253)."
+  },
+  {
+    "id": "possession",
+    "name": "Possession",
+    "discipline": "Auspex",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 251–252"
+  },
+  {
+    "id": "telepathy",
+    "name": "Telepathy",
+    "discipline": "Auspex",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 252 (PDF 254)."
+  },
+  {
+    "id": "unburdening-the-bestial-soul",
+    "name": "Unburdening The Bestial Soul",
+    "discipline": "Auspex",
+    "level": 5,
+    "kind": "Power",
+    "source": "Players Guide, p. 71-72 (PDF 73-74)."
+  },
+  {
+    "id": "cats-grace",
+    "name": "Cat’s Grace",
+    "discipline": "Celerity",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 252 (PDF 254)."
+  },
+  {
+    "id": "rapid-reflexes",
+    "name": "Rapid Reflexes",
+    "discipline": "Celerity",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 253 (PDF 255)."
+  },
+  {
+    "id": "fleetness",
+    "name": "Fleetness",
+    "discipline": "Celerity",
+    "level": 2,
+    "kind": "Power",
+    "source": "Corebook, p. 253 (PDF 255)."
+  },
+  {
+    "id": "rush-job",
+    "name": "Rush Job",
+    "discipline": "Celerity",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 72 (PDF 74)."
+  },
+  {
+    "id": "blink",
+    "name": "Blink",
+    "discipline": "Celerity",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 253"
+  },
+  {
+    "id": "traversal",
+    "name": "Traversal",
+    "discipline": "Celerity",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 253-254 (PDF 255-256)."
+  },
+  {
+    "id": "weaving",
+    "name": "Weaving",
+    "discipline": "Celerity",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 72 (PDF 74)."
+  },
+  {
+    "id": "draught-of-elegance",
+    "name": "Draught Of Elegance",
+    "discipline": "Celerity",
+    "level": 4,
+    "kind": "Power",
+    "source": "Corebook, p. 254 (PDF 256)."
+  },
+  {
+    "id": "unerring-aim",
+    "name": "Unerring Aim",
+    "discipline": "Celerity",
+    "level": 4,
+    "kind": "Power",
+    "source": "Corebook, p. 254 (PDF 256)."
+  },
+  {
+    "id": "blurred-momentum",
+    "name": "Blurred Momentum",
+    "discipline": "Celerity",
+    "level": 4,
+    "kind": "Power",
+    "source": "Players Guide, p. 72 (PDF 74)."
+  },
+  {
+    "id": "unseen-strike",
+    "name": "Unseen Strike",
+    "discipline": "Celerity",
+    "level": 4,
+    "kind": "Power",
+    "source": "Players Guide, p. 73 (PDF 75)."
+  },
+  {
+    "id": "lightning-strike",
+    "name": "Lightning Strike",
+    "discipline": "Celerity",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 254 (PDF 256)."
+  },
+  {
+    "id": "split-second",
+    "name": "Split Second",
+    "discipline": "Celerity",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 254 (PDF 256)."
+  },
+  {
+    "id": "cloud-memory",
+    "name": "Cloud Memory",
+    "discipline": "Dominate",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 256 (PDF 258)."
+  },
+  {
+    "id": "compel",
+    "name": "Compel",
+    "discipline": "Dominate",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 256 (PDF 258)."
+  },
+  {
+    "id": "slavish-devotion",
+    "name": "Slavish Devotion",
+    "discipline": "Dominate",
+    "level": 1,
+    "kind": "Power",
+    "source": "Players Guide, p. 73 (PDF 75)."
+  },
+  {
+    "id": "mesmerize",
+    "name": "Mesmerize",
+    "discipline": "Dominate",
+    "level": 2,
+    "kind": "Power",
+    "source": "Corebook, p. 256 (PDF 258)."
+  },
+  {
+    "id": "dementation",
+    "name": "Dementation",
+    "discipline": "Dominate",
+    "level": 2,
+    "kind": "Power",
+    "source": "Corebook, p. 256-257 (PDF 258-259)."
+  },
+  {
+    "id": "domitors-favor",
+    "name": "Domitor’s Favor",
+    "discipline": "Dominate",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 74 (PDF 76)."
+  },
+  {
+    "id": "forgetful-mind",
+    "name": "The Forgetful Mind",
+    "discipline": "Dominate",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 257"
+  },
+  {
+    "id": "submerged-directive",
+    "name": "Submerged Directive",
+    "discipline": "Dominate",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 257 (PDF 259)."
+  },
+  {
+    "id": "rationalize",
+    "name": "Rationalize",
+    "discipline": "Dominate",
+    "level": 4,
+    "kind": "Power",
+    "source": "Corebook, p. 257 (PDF 259)."
+  },
+  {
+    "id": "ancestral-dominion",
+    "name": "Ancestral Dominion",
+    "discipline": "Dominate",
+    "level": 4,
+    "kind": "Power",
+    "source": "Players Guide, p. 74 (PDF 76)."
+  },
+  {
+    "id": "implant-suggestion",
+    "name": "Implant Suggestion",
+    "discipline": "Dominate",
+    "level": 4,
+    "kind": "Power",
+    "source": "Players Guide, p. 74 (PDF 76)."
+  },
+  {
+    "id": "mass-manipulation",
+    "name": "Mass Manipulation",
+    "discipline": "Dominate",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 257 (PDF 259)."
+  },
+  {
+    "id": "terminal-decree",
+    "name": "Terminal Decree",
+    "discipline": "Dominate",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 257 (PDF 259)."
+  },
+  {
+    "id": "resilience",
+    "name": "Resilience",
+    "discipline": "Fortitude",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 258 (PDF 260)."
+  },
+  {
+    "id": "unswayable-mind",
+    "name": "Unswayable Mind",
+    "discipline": "Fortitude",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 258 (PDF 260)."
+  },
+  {
+    "id": "toughness",
+    "name": "Toughness",
+    "discipline": "Fortitude",
+    "level": 2,
+    "kind": "Power",
+    "source": "Corebook, p. 258 (PDF 260)."
+  },
+  {
+    "id": "enduring-beasts",
+    "name": "Enduring Beasts",
+    "discipline": "Fortitude",
+    "level": 2,
+    "kind": "Power",
+    "source": "Corebook, p. 258-259 (PDF 260-261)."
+  },
+  {
+    "id": "earths-perseverance",
+    "name": "Earth’s Perseverance",
+    "discipline": "Fortitude",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 74-75 (PDF 76-77)."
+  },
+  {
+    "id": "invigorating-vitae",
+    "name": "Invigorating Vitae",
+    "discipline": "Fortitude",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 75 (PDF 77)."
+  },
+  {
+    "id": "defy-bane",
+    "name": "Defy Bane",
+    "discipline": "Fortitude",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 259 (PDF 261)."
+  },
+  {
+    "id": "fortify-the-inner-facade",
+    "name": "Fortify The Inner Facade",
+    "discipline": "Fortitude",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 259 (PDF 261)."
+  },
+  {
+    "id": "valeren",
+    "name": "Valeren",
+    "discipline": "Fortitude",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 75 (PDF 77)."
+  },
+  {
+    "id": "draught-of-endurance",
+    "name": "Draught Of Endurance",
+    "discipline": "Fortitude",
+    "level": 4,
+    "kind": "Power",
+    "source": "Corebook, p. 259 (PDF 261)."
+  },
+  {
+    "id": "gorgons-scales",
+    "name": "Gorgon’s Scales",
+    "discipline": "Fortitude",
+    "level": 4,
+    "kind": "Power",
+    "source": "Players Guide, p. 75-76 (PDF 77-78)."
+  },
+  {
+    "id": "flesh-of-marble",
+    "name": "Flesh Of Marble",
+    "discipline": "Fortitude",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 259-260 (PDF 261-262)."
+  },
+  {
+    "id": "prowess-from-pain",
+    "name": "Prowess From Pain",
+    "discipline": "Fortitude",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 260 (PDF 262)."
+  },
+  {
+    "id": "cloak-of-shadows",
+    "name": "Cloak Of Shadows",
+    "discipline": "Obfuscate",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 261 (PDF 263)."
+  },
+  {
+    "id": "silence-of-death",
+    "name": "Silence Of Death",
+    "discipline": "Obfuscate",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 261 (PDF 263)."
+  },
+  {
+    "id": "unseen-passage",
+    "name": "Unseen Passage",
+    "discipline": "Obfuscate",
+    "level": 2,
+    "kind": "Power",
+    "source": "Corebook, p. 261 (PDF 263)."
+  },
+  {
+    "id": "chimerstry",
+    "name": "Chimerstry",
+    "discipline": "Obfuscate",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 76-77 (PDF 78-79)."
+  },
+  {
+    "id": "ghost-in-the-machine",
+    "name": "Ghost In The Machine",
+    "discipline": "Obfuscate",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 262 (PDF 264)."
+  },
+  {
+    "id": "mask-of-a-thousand-faces",
+    "name": "Mask Of A Thousand Faces",
+    "discipline": "Obfuscate",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 262 (PDF 264)."
+  },
+  {
+    "id": "fata-morgana",
+    "name": "Fata Morgana",
+    "discipline": "Obfuscate",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 77 (PDF 79)."
+  },
+  {
+    "id": "mental-maze",
+    "name": "Mental Maze",
+    "discipline": "Obfuscate",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 77-78 (PDF 79-80)."
+  },
+  {
+    "id": "mind-masque",
+    "name": "Mind Masque",
+    "discipline": "Obfuscate",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 78-79 (PDF 80-81)."
+  },
+  {
+    "id": "conceal",
+    "name": "Conceal",
+    "discipline": "Obfuscate",
+    "level": 4,
+    "kind": "Power",
+    "source": "Corebook, p. 262 (PDF 264)."
+  },
+  {
+    "id": "vanish",
+    "name": "Vanish",
+    "discipline": "Obfuscate",
+    "level": 4,
+    "kind": "Power",
+    "source": "Corebook, p. 262-263 (PDF 264-265)."
+  },
+  {
+    "id": "cloak-the-gathering",
+    "name": "Cloak The Gathering",
+    "discipline": "Obfuscate",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 263 (PDF 265)."
+  },
+  {
+    "id": "impostors-guise",
+    "name": "Impostor’s Guise",
+    "discipline": "Obfuscate",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 263 (PDF 265)."
+  },
+  {
+    "id": "lethal-body",
+    "name": "Lethal Body",
+    "discipline": "Potence",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 264"
+  },
+  {
+    "id": "soaring-leap",
+    "name": "Soaring Leap",
+    "discipline": "Potence",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 264"
+  },
+  {
+    "id": "prowess",
+    "name": "Prowess",
+    "discipline": "Potence",
+    "level": 2,
+    "kind": "Power",
+    "source": "Corebook, p. 264 (PDF 266)."
+  },
+  {
+    "id": "relentless-grasp",
+    "name": "Relentless Grasp",
+    "discipline": "Potence",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 79 (PDF 81)."
+  },
+  {
+    "id": "brutal-feed",
+    "name": "Brutal Feed",
+    "discipline": "Potence",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 264 (PDF 266)."
+  },
+  {
+    "id": "spark-of-rage",
+    "name": "Spark Of Rage",
+    "discipline": "Potence",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 265 (PDF 267)."
+  },
+  {
+    "id": "uncanny-grip",
+    "name": "Uncanny Grip",
+    "discipline": "Potence",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 265 (PDF 267)."
+  },
+  {
+    "id": "wrecker",
+    "name": "Wrecker",
+    "discipline": "Potence",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 79 (PDF 81)."
+  },
+  {
+    "id": "draught-of-might",
+    "name": "Draught Of Might",
+    "discipline": "Potence",
+    "level": 4,
+    "kind": "Power",
+    "source": "Corebook, p. 265 (PDF 267)."
+  },
+  {
+    "id": "crash-down",
+    "name": "Crash Down",
+    "discipline": "Potence",
+    "level": 4,
+    "kind": "Power",
+    "source": "Players Guide, p. 79 (PDF 81)."
+  },
+  {
+    "id": "earthshock",
+    "name": "Earthshock",
+    "discipline": "Potence",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 265 (PDF 267)."
+  },
+  {
+    "id": "fist-of-caine",
+    "name": "Fist Of Caine",
+    "discipline": "Potence",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 266 (PDF 268)."
+  },
+  {
+    "id": "subtle-hammer",
+    "name": "Subtle Hammer",
+    "discipline": "Potence",
+    "level": 5,
+    "kind": "Power",
+    "source": "Players Guide, p. 79-80 (PDF 81-82)."
+  },
+  {
+    "id": "awe",
+    "name": "Awe",
+    "discipline": "Presence",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 267 (PDF 269)."
+  },
+  {
+    "id": "daunt",
+    "name": "Daunt",
+    "discipline": "Presence",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 267 (PDF 269)."
+  },
+  {
+    "id": "eyes-of-the-serpent",
+    "name": "Eyes Of The Serpent",
+    "discipline": "Presence",
+    "level": 1,
+    "kind": "Power",
+    "source": "Players Guide, p. 80 (PDF 82)."
+  },
+  {
+    "id": "lingering-kiss",
+    "name": "Lingering Kiss",
+    "discipline": "Presence",
+    "level": 2,
+    "kind": "Power",
+    "source": "Corebook, p. 267 (PDF 269)."
+  },
+  {
+    "id": "melpominee",
+    "name": "Melpominee",
+    "discipline": "Presence",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 80 (PDF 82)."
+  },
+  {
+    "id": "dread-gaze",
+    "name": "Dread Gaze",
+    "discipline": "Presence",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 267-268 (PDF 269-270)."
+  },
+  {
+    "id": "entrancement",
+    "name": "Entrancement",
+    "discipline": "Presence",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 268 (PDF 270)."
+  },
+  {
+    "id": "thrown-voice",
+    "name": "Thrown Voice",
+    "discipline": "Presence",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 80 (PDF 82)."
+  },
+  {
+    "id": "irresistible-voice",
+    "name": "Irresistible Voice",
+    "discipline": "Presence",
+    "level": 4,
+    "kind": "Power",
+    "source": "Corebook, p. 268 (PDF 270)."
+  },
+  {
+    "id": "summon",
+    "name": "Summon",
+    "discipline": "Presence",
+    "level": 4,
+    "kind": "Power",
+    "source": "Corebook, p. 268 (PDF 270)."
+  },
+  {
+    "id": "suffuse-the-edifice",
+    "name": "Suffuse The Edifice",
+    "discipline": "Presence",
+    "level": 4,
+    "kind": "Power",
+    "source": "Players Guide, p. 80-81 (PDF 82-83)."
+  },
+  {
+    "id": "majesty",
+    "name": "Majesty",
+    "discipline": "Presence",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 268-269 (PDF 270-271)."
+  },
+  {
+    "id": "star-magnetism",
+    "name": "Star Magnetism",
+    "discipline": "Presence",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 269 (PDF 271)."
+  },
+  {
+    "id": "eyes-of-the-beast",
+    "name": "Eyes of the Beast",
+    "discipline": "Protean",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 269"
+  },
+  {
+    "id": "weight-of-the-feather",
+    "name": "Weight Of The Feather",
+    "discipline": "Protean",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 269-270 (PDF 271-272)."
+  },
+  {
+    "id": "feral-weapons",
+    "name": "Feral Weapons",
+    "discipline": "Protean",
+    "level": 2,
+    "kind": "Power",
+    "source": "Corebook, p. 270"
+  },
+  {
+    "id": "vicissitude",
+    "name": "Vicissitude",
+    "discipline": "Protean",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 81-82 (PDF 83-84)."
+  },
+  {
+    "id": "earth-meld",
+    "name": "Earth Meld",
+    "discipline": "Protean",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 270 (PDF 272)."
+  },
+  {
+    "id": "shapechange",
+    "name": "Shapechange",
+    "discipline": "Protean",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 270-271 (PDF 272-273)."
+  },
+  {
+    "id": "fleshcrafting",
+    "name": "Fleshcrafting",
+    "discipline": "Protean",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 82-83 (PDF 84-85)."
+  },
+  {
+    "id": "metamorphosis",
+    "name": "Metamorphosis",
+    "discipline": "Protean",
+    "level": 4,
+    "kind": "Power",
+    "source": "Corebook, p. 271 (PDF 273)."
+  },
+  {
+    "id": "horrid-form",
+    "name": "Horrid Form",
+    "discipline": "Protean",
+    "level": 4,
+    "kind": "Power",
+    "source": "Players Guide, p. 83 (PDF 85)."
+  },
+  {
+    "id": "mist-form",
+    "name": "Mist Form",
+    "discipline": "Protean",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 271 (PDF 273)."
+  },
+  {
+    "id": "the-unfettered-heart",
+    "name": "The Unfettered Heart",
+    "discipline": "Protean",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 271 (PDF 273)."
+  },
+  {
+    "id": "one-with-the-land",
+    "name": "One With The Land",
+    "discipline": "Protean",
+    "level": 5,
+    "kind": "Power",
+    "source": "Players Guide, p. 83-84 (PDF 85-86)."
+  },
+  {
+    "id": "ashes-to-ashes",
+    "name": "Ashes To Ashes",
+    "discipline": "Oblivion",
+    "level": 1,
+    "kind": "Power",
+    "source": "Players Guide, p. 85 (PDF 87)."
+  },
+  {
+    "id": "the-binding-fetter",
+    "name": "The Binding Fetter",
+    "discipline": "Oblivion",
+    "level": 1,
+    "kind": "Power",
+    "source": "Players Guide, p. 85 (PDF 87)."
+  },
+  {
+    "id": "oblivions-sight",
+    "name": "Oblivion’s Sight",
+    "discipline": "Oblivion",
+    "level": 1,
+    "kind": "Power",
+    "source": "Players Guide, p. 85 (PDF 87)."
+  },
+  {
+    "id": "shadow-cloak",
+    "name": "Shadow Cloak",
+    "discipline": "Oblivion",
+    "level": 1,
+    "kind": "Power",
+    "source": "Players Guide, p. 85-86 (PDF 87-88)."
+  },
+  {
+    "id": "arms-of-ahriman",
+    "name": "Arms Of Ahriman",
+    "discipline": "Oblivion",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 86-87 (PDF 88-89)."
+  },
+  {
+    "id": "fatal-prediction",
+    "name": "Fatal Prediction",
+    "discipline": "Oblivion",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 87 (PDF 89)."
+  },
+  {
+    "id": "shadow-cast",
+    "name": "Shadow Cast",
+    "discipline": "Oblivion",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 87 (PDF 89)."
+  },
+  {
+    "id": "where-the-veil-thins",
+    "name": "Where The Veil Thins",
+    "discipline": "Oblivion",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 87 (PDF 89)."
+  },
+  {
+    "id": "aura-of-decay",
+    "name": "Aura Of Decay",
+    "discipline": "Oblivion",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 88 (PDF 90)."
+  },
+  {
+    "id": "passion-feast",
+    "name": "Passion Feast",
+    "discipline": "Oblivion",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 88-89 (PDF 90-91)."
+  },
+  {
+    "id": "shadow-perspective",
+    "name": "Shadow Perspective",
+    "discipline": "Oblivion",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 89 (PDF 91)."
+  },
+  {
+    "id": "shadow-servant",
+    "name": "Shadow Servant",
+    "discipline": "Oblivion",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 89 (PDF 91)."
+  },
+  {
+    "id": "touch-of-oblivion",
+    "name": "Touch Of Oblivion",
+    "discipline": "Oblivion",
+    "level": 3,
+    "kind": "Power",
+    "source": "Players Guide, p. 89 (PDF 91)."
+  },
+  {
+    "id": "necrotic-plague",
+    "name": "Necrotic Plague",
+    "discipline": "Oblivion",
+    "level": 4,
+    "kind": "Power",
+    "source": "Players Guide, p. 89-90 (PDF 91-92)."
+  },
+  {
+    "id": "stygian-shroud",
+    "name": "Stygian Shroud",
+    "discipline": "Oblivion",
+    "level": 4,
+    "kind": "Power",
+    "source": "Players Guide, p. 90 (PDF 92)."
+  },
+  {
+    "id": "shadow-step",
+    "name": "Shadow Step",
+    "discipline": "Oblivion",
+    "level": 5,
+    "kind": "Power",
+    "source": "Players Guide, p. 90-91 (PDF 92-93)."
+  },
+  {
+    "id": "skuld-fulfilled",
+    "name": "Skuld Fulfilled",
+    "discipline": "Oblivion",
+    "level": 5,
+    "kind": "Power",
+    "source": "Players Guide, p. 91 (PDF 93)."
+  },
+  {
+    "id": "tenebrous-avatar",
+    "name": "Tenebrous Avatar",
+    "discipline": "Oblivion",
+    "level": 5,
+    "kind": "Power",
+    "source": "Players Guide, p. 91 (PDF 93)."
+  },
+  {
+    "id": "corrosive-vitae",
+    "name": "Corrosive Vitae",
+    "discipline": "Blood Sorcery",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 272 (PDF 274)."
+  },
+  {
+    "id": "a-taste-for-blood",
+    "name": "A Taste For Blood",
+    "discipline": "Blood Sorcery",
+    "level": 1,
+    "kind": "Power",
+    "source": "Corebook, p. 272-273 (PDF 274-275)."
+  },
+  {
+    "id": "extinguish-vitae",
+    "name": "Extinguish Vitae",
+    "discipline": "Blood Sorcery",
+    "level": 2,
+    "kind": "Power",
+    "source": "Corebook, p. 273"
+  },
+  {
+    "id": "scour-secrets",
+    "name": "Scour Secrets",
+    "discipline": "Blood Sorcery",
+    "level": 2,
+    "kind": "Power",
+    "source": "Players Guide, p. 98 (PDF 100)."
+  },
+  {
+    "id": "blood-of-potency",
+    "name": "Blood Of Potency",
+    "discipline": "Blood Sorcery",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 273 (PDF 275)."
+  },
+  {
+    "id": "scorpions-touch",
+    "name": "Scorpion’s Touch",
+    "discipline": "Blood Sorcery",
+    "level": 3,
+    "kind": "Power",
+    "source": "Corebook, p. 273-274 (PDF 275-276)."
+  },
+  {
+    "id": "theft-of-vitae",
+    "name": "Theft Of Vitae",
+    "discipline": "Blood Sorcery",
+    "level": 4,
+    "kind": "Power",
+    "source": "Corebook, p. 274 (PDF 276)."
+  },
+  {
+    "id": "blood-aegis",
+    "name": "Blood Aegis",
+    "discipline": "Blood Sorcery",
+    "level": 4,
+    "kind": "Power",
+    "source": "Players Guide, p. 98-99 (PDF 100-101)."
+  },
+  {
+    "id": "baals-caress",
+    "name": "Baal’s Caress",
+    "discipline": "Blood Sorcery",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 274 (PDF 276)."
+  },
+  {
+    "id": "cauldron-of-blood",
+    "name": "Cauldron Of Blood",
+    "discipline": "Blood Sorcery",
+    "level": 5,
+    "kind": "Power",
+    "source": "Corebook, p. 274 (PDF 276)."
+  },
+  {
+    "id": "blood-walk",
+    "name": "Blood Walk",
+    "discipline": "Blood Sorcery",
+    "level": 1,
+    "kind": "Ritual",
+    "source": "Corebook, p. 276"
+  },
+  {
+    "id": "clinging-of-the-insect",
+    "name": "Clinging of the Insect",
+    "discipline": "Blood Sorcery",
+    "level": 1,
+    "kind": "Ritual",
+    "source": "Corebook, p. 276"
+  },
+  {
+    "id": "craft-bloodstone",
+    "name": "Craft Bloodstone",
+    "discipline": "Blood Sorcery",
+    "level": 1,
+    "kind": "Ritual",
+    "source": "Corebook, p. 276"
+  },
+  {
+    "id": "wake-with-evenings-freshness",
+    "name": "Wake With Evening’s Freshness",
+    "discipline": "Blood Sorcery",
+    "level": 1,
+    "kind": "Ritual",
+    "source": "Corebook, p. 276-277 (PDF 278-279)."
+  },
+  {
+    "id": "ward-against-ghouls",
+    "name": "Ward Against Ghouls",
+    "discipline": "Blood Sorcery",
+    "level": 1,
+    "kind": "Ritual",
+    "source": "Corebook, p. 277 (PDF 279)."
+  },
+  {
+    "id": "douse-the-fear",
+    "name": "Douse The Fear",
+    "discipline": "Blood Sorcery",
+    "level": 1,
+    "kind": "Ritual",
+    "source": "Players Guide, p. 99 (PDF 101)."
+  },
+  {
+    "id": "seal-the-brand",
+    "name": "Seal The Brand",
+    "discipline": "Blood Sorcery",
+    "level": 1,
+    "kind": "Ritual",
+    "source": "Players Guide, p. 99-100 (PDF 101-102)."
+  },
+  {
+    "id": "communicate-with-kindred-sire",
+    "name": "Communicate With Kindred Sire",
+    "discipline": "Blood Sorcery",
+    "level": 2,
+    "kind": "Ritual",
+    "source": "Corebook, p. 277 (PDF 279)."
+  },
+  {
+    "id": "eyes-of-babel",
+    "name": "Eyes Of Babel",
+    "discipline": "Blood Sorcery",
+    "level": 2,
+    "kind": "Ritual",
+    "source": "Corebook, p. 277 (PDF 279)."
+  },
+  {
+    "id": "illuminate-the-trail-of-prey",
+    "name": "Illuminate The Trail Of Prey",
+    "discipline": "Blood Sorcery",
+    "level": 2,
+    "kind": "Ritual",
+    "source": "Corebook, p. 277 (PDF 279)."
+  },
+  {
+    "id": "truth-of-blood",
+    "name": "Truth Of Blood",
+    "discipline": "Blood Sorcery",
+    "level": 2,
+    "kind": "Ritual",
+    "source": "Corebook, p. 277-278 (PDF 279-280)."
+  },
+  {
+    "id": "ward-against-spirits",
+    "name": "Ward Against Spirits",
+    "discipline": "Blood Sorcery",
+    "level": 2,
+    "kind": "Ritual",
+    "source": "Corebook, p. 278 (PDF 280)."
+  },
+  {
+    "id": "warding-circle-against-ghouls",
+    "name": "Warding Circle Against Ghouls",
+    "discipline": "Blood Sorcery",
+    "level": 2,
+    "kind": "Ritual",
+    "source": "Corebook, p. 278 (PDF 280)."
+  },
+  {
+    "id": "as-fog-on-water",
+    "name": "As Fog On Water",
+    "discipline": "Blood Sorcery",
+    "level": 2,
+    "kind": "Ritual",
+    "source": "Players Guide, p. 100 (PDF 102)."
+  },
+  {
+    "id": "calix-secretus",
+    "name": "Calix Secretus",
+    "discipline": "Blood Sorcery",
+    "level": 2,
+    "kind": "Ritual",
+    "source": "Players Guide, p. 100 (PDF 102)."
+  },
+  {
+    "id": "soporific-touch",
+    "name": "Soporific Touch",
+    "discipline": "Blood Sorcery",
+    "level": 2,
+    "kind": "Ritual",
+    "source": "Players Guide, p. 100 (PDF 102)."
+  },
+  {
+    "id": "dagons-call",
+    "name": "Dagon’s Call",
+    "discipline": "Blood Sorcery",
+    "level": 3,
+    "kind": "Ritual",
+    "source": "Corebook, p. 278 (PDF 280)."
+  },
+  {
+    "id": "deflection-of-wooden-doom",
+    "name": "Deflection Of Wooden Doom",
+    "discipline": "Blood Sorcery",
+    "level": 3,
+    "kind": "Ritual",
+    "source": "Corebook, p. 278 (PDF 280)."
+  },
+  {
+    "id": "essence-of-air",
+    "name": "Essence Of Air",
+    "discipline": "Blood Sorcery",
+    "level": 3,
+    "kind": "Ritual",
+    "source": "Corebook, p. 278-279 (PDF 280-281)."
+  },
+  {
+    "id": "firewalker",
+    "name": "Firewalker",
+    "discipline": "Blood Sorcery",
+    "level": 3,
+    "kind": "Ritual",
+    "source": "Corebook, p. 279 (PDF 281)."
+  },
+  {
+    "id": "ward-against-lupines",
+    "name": "Ward Against Lupines",
+    "discipline": "Blood Sorcery",
+    "level": 3,
+    "kind": "Ritual",
+    "source": "Corebook, p. 279 (PDF 281)."
+  },
+  {
+    "id": "warding-circle-against-spirits",
+    "name": "Warding Circle Against Spirits",
+    "discipline": "Blood Sorcery",
+    "level": 3,
+    "kind": "Ritual",
+    "source": "Corebook, p. 279 (PDF 281)."
+  },
+  {
+    "id": "fire-in-the-blood",
+    "name": "Fire In The Blood",
+    "discipline": "Blood Sorcery",
+    "level": 3,
+    "kind": "Ritual",
+    "source": "Players Guide, p. 100-101 (PDF 102-103)."
+  },
+  {
+    "id": "one-with-the-blade",
+    "name": "One With The Blade",
+    "discipline": "Blood Sorcery",
+    "level": 3,
+    "kind": "Ritual",
+    "source": "Players Guide, p. 101 (PDF 103)."
+  },
+  {
+    "id": "defense-of-the-sacred-haven",
+    "name": "Defense Of The Sacred Haven",
+    "discipline": "Blood Sorcery",
+    "level": 4,
+    "kind": "Ritual",
+    "source": "Corebook, p. 279 (PDF 281)."
+  },
+  {
+    "id": "eyes-of-the-nighthawk",
+    "name": "Eyes Of The Nighthawk",
+    "discipline": "Blood Sorcery",
+    "level": 4,
+    "kind": "Ritual",
+    "source": "Corebook, p. 279-280 (PDF 281-282)."
+  },
+  {
+    "id": "incorporeal-passage",
+    "name": "Incorporeal Passage",
+    "discipline": "Blood Sorcery",
+    "level": 4,
+    "kind": "Ritual",
+    "source": "Corebook, p. 280 (PDF 282)."
+  },
+  {
+    "id": "ward-against-cainites",
+    "name": "Ward Against Cainites",
+    "discipline": "Blood Sorcery",
+    "level": 4,
+    "kind": "Ritual",
+    "source": "Corebook, p. 280 (PDF 282)."
+  },
+  {
+    "id": "warding-circle-against-lupines",
+    "name": "Warding Circle Against Lupines",
+    "discipline": "Blood Sorcery",
+    "level": 4,
+    "kind": "Ritual",
+    "source": "Corebook, p. 280 (PDF 282)."
+  },
+  {
+    "id": "feast-of-ashes",
+    "name": "Feast Of Ashes",
+    "discipline": "Blood Sorcery",
+    "level": 4,
+    "kind": "Ritual",
+    "source": "Players Guide, p. 101 (PDF 103)."
+  },
+  {
+    "id": "guided-memory",
+    "name": "Guided Memory",
+    "discipline": "Blood Sorcery",
+    "level": 4,
+    "kind": "Ritual",
+    "source": "Players Guide, p. 101-102 (PDF 103-104)."
+  },
+  {
+    "id": "invisible-chains-of-binding",
+    "name": "Invisible Chains Of Binding",
+    "discipline": "Blood Sorcery",
+    "level": 4,
+    "kind": "Ritual",
+    "source": "Players Guide, p. 102 (PDF 104)."
+  },
+  {
+    "id": "escape-to-true-sanctuary",
+    "name": "Escape To True Sanctuary",
+    "discipline": "Blood Sorcery",
+    "level": 5,
+    "kind": "Ritual",
+    "source": "Corebook, p. 280-281 (PDF 282-283)."
+  },
+  {
+    "id": "heart-of-stone",
+    "name": "Heart Of Stone",
+    "discipline": "Blood Sorcery",
+    "level": 5,
+    "kind": "Ritual",
+    "source": "Corebook, p. 281 (PDF 283)."
+  },
+  {
+    "id": "shaft-of-belated-dissolution",
+    "name": "Shaft Of Belated Dissolution",
+    "discipline": "Blood Sorcery",
+    "level": 5,
+    "kind": "Ritual",
+    "source": "Corebook, p. 281-282 (PDF 283-284)."
+  },
+  {
+    "id": "warding-circle-against-cainites",
+    "name": "Warding Circle Against Cainites",
+    "discipline": "Blood Sorcery",
+    "level": 5,
+    "kind": "Ritual",
+    "source": "Corebook, p. 282 (PDF 284)."
+  },
+  {
+    "id": "antebrachia-ignium",
+    "name": "Antebrachia Ignium",
+    "discipline": "Blood Sorcery",
+    "level": 5,
+    "kind": "Ritual",
+    "source": "Players Guide, p. 102-103 (PDF 104-105)."
+  },
+  {
+    "id": "dominion",
+    "name": "Dominion",
+    "discipline": "Blood Sorcery",
+    "level": 5,
+    "kind": "Ritual",
+    "source": "Players Guide, p. 103 (PDF 105)."
+  },
+  {
+    "id": "the-gift-of-false-life",
+    "name": "The Gift Of False Life",
+    "discipline": "Oblivion",
+    "level": 1,
+    "kind": "Ceremony",
+    "source": "Players Guide, p. 92 (PDF 94)."
+  },
+  {
+    "id": "summon-spirit",
+    "name": "Summon Spirit",
+    "discipline": "Oblivion",
+    "level": 1,
+    "kind": "Ceremony",
+    "source": "Players Guide, p. 92-93 (PDF 94-95)."
+  },
+  {
+    "id": "awaken-the-homuncular-servant",
+    "name": "Awaken The Homuncular Servant",
+    "discipline": "Oblivion",
+    "level": 2,
+    "kind": "Ceremony",
+    "source": "Players Guide, p. 93 (PDF 95)."
+  },
+  {
+    "id": "compel-spirit",
+    "name": "Compel Spirit",
+    "discipline": "Oblivion",
+    "level": 2,
+    "kind": "Ceremony",
+    "source": "Players Guide, p. 94 (PDF 96)."
+  },
+  {
+    "id": "host-spirit",
+    "name": "Host Spirit",
+    "discipline": "Oblivion",
+    "level": 3,
+    "kind": "Ceremony",
+    "source": "Players Guide, p. 94-95 (PDF 96-97)."
+  },
+  {
+    "id": "shambling-hordes",
+    "name": "Shambling Hordes",
+    "discipline": "Oblivion",
+    "level": 3,
+    "kind": "Ceremony",
+    "source": "Players Guide, p. 95-96 (PDF 97-98)."
+  },
+  {
+    "id": "bind-the-spirit",
+    "name": "Bind The Spirit",
+    "discipline": "Oblivion",
+    "level": 4,
+    "kind": "Ceremony",
+    "source": "Players Guide, p. 96 (PDF 98)."
+  },
+  {
+    "id": "split-the-veil",
+    "name": "Split The Veil",
+    "discipline": "Oblivion",
+    "level": 4,
+    "kind": "Ceremony",
+    "source": "Players Guide, p. 96-97 (PDF 98-99)."
+  },
+  {
+    "id": "lazarene-blessing",
+    "name": "Lazarene Blessing",
+    "discipline": "Oblivion",
+    "level": 5,
+    "kind": "Ceremony",
+    "source": "Players Guide, p. 97-98 (PDF 99-100)."
+  },
+  {
+    "id": "far-reach",
+    "name": "Far Reach",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 1,
+    "kind": "Formula",
+    "source": "Corebook, p. 284-285 (PDF 286-287)."
+  },
+  {
+    "id": "haze",
+    "name": "Haze",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 1,
+    "kind": "Formula",
+    "source": "Corebook, p. 285 (PDF 287)."
+  },
+  {
+    "id": "profane-hieros-gamos",
+    "name": "Profane Hieros Gamos",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 1,
+    "kind": "Formula",
+    "source": "Corebook, p. 285 (PDF 287)."
+  },
+  {
+    "id": "mercurian-tongue",
+    "name": "Mercurian Tongue",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 1,
+    "kind": "Formula",
+    "source": "Players Guide, p. 103 (PDF 105)."
+  },
+  {
+    "id": "plug-in",
+    "name": "Plug-In",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 1,
+    "kind": "Formula",
+    "source": "Players Guide, p. 103-104 (PDF 105-106)."
+  },
+  {
+    "id": "envelop",
+    "name": "Envelop",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 2,
+    "kind": "Formula",
+    "source": "Corebook, p. 285-286 (PDF 287-288)."
+  },
+  {
+    "id": "friends-list",
+    "name": "Friends List",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 2,
+    "kind": "Formula",
+    "source": "Players Guide, p. 104 (PDF 106)."
+  },
+  {
+    "id": "defractionate",
+    "name": "Defractionate",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 3,
+    "kind": "Formula",
+    "source": "Corebook, p. 286 (PDF 288)."
+  },
+  {
+    "id": "mandagloire",
+    "name": "Mandagloire",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 3,
+    "kind": "Formula",
+    "source": "Players Guide, p. 104-105 (PDF 106-107)."
+  },
+  {
+    "id": "rumor",
+    "name": "Rumor",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 3,
+    "kind": "Formula",
+    "source": "Players Guide, p. 105 (PDF 107)."
+  },
+  {
+    "id": "tank",
+    "name": "Tank",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 3,
+    "kind": "Formula",
+    "source": "Players Guide, p. 105 (PDF 107)."
+  },
+  {
+    "id": "airborne-momentum",
+    "name": "Airborne Momentum",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 4,
+    "kind": "Formula",
+    "source": "Corebook, p. 287 (PDF 289)."
+  },
+  {
+    "id": "short-circuit",
+    "name": "Short Circuit",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 4,
+    "kind": "Formula",
+    "source": "Players Guide, p. 105 (PDF 107)."
+  },
+  {
+    "id": "toxic-personality",
+    "name": "Toxic Personality",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 4,
+    "kind": "Formula",
+    "source": "Players Guide, p. 105-106 (PDF 107-108)."
+  },
+  {
+    "id": "awaken-the-sleeper",
+    "name": "Awaken The Sleeper",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 5,
+    "kind": "Formula",
+    "source": "Corebook, p. 287 (PDF 289)."
+  },
+  {
+    "id": "flowering-amaranth",
+    "name": "Flowering Amaranth",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 5,
+    "kind": "Formula",
+    "source": "Players Guide, p. 106 (PDF 108)."
+  },
+  {
+    "id": "moment-of-clarity",
+    "name": "Moment Of Clarity",
+    "discipline": "Thin-Blood Alchemy",
+    "level": 5,
+    "kind": "Formula",
+    "source": "Players Guide, p. 106 (PDF 108)."
+  }
+]
