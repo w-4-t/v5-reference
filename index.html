@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141416">
+<title>VTM V5 Reference</title><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141416;color:#eee9e2;font:14px Arial,sans-serif}button,input,select{font:inherit}button,a,input,select,summary{-webkit-tap-highlight-color:transparent}button,select,summary{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #db9ca2;outline-offset:3px}button{color:inherit} .app-head{max-width:1160px;margin:auto;padding:30px 20px 18px}.app-brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.app-brand h1{font:400 28px Georgia,serif;margin:0}.app-brand span{font-size:11px;letter-spacing:1px;color:#bca8a3}.app-head p{color:#b9aaa3;line-height:1.5;margin:10px 0 20px}.search-line{display:flex;gap:10px}.search-line input{flex:1;min-width:0;background:#222125;color:#eee9e2;border:1px solid #50454a;border-radius:6px;padding:12px 14px;font-size:16px}.app-button{background:#282127;border:1px solid #66504c;border-radius:6px;min-height:44px;padding:9px 14px}.app-button:hover{background:#382830}.app-filters{margin-top:14px;border-bottom:1px solid #42383d;padding-bottom:15px}.app-filters summary{color:#d8c4c0;min-height:30px}.filter-fields{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px;align-items:end}.filter-fields label{display:flex;flex-direction:column;gap:6px;color:#baa9a3;font-size:12px}.filter-fields select{background:#222125;border:1px solid #50454a;color:#eee9e2;padding:10px;min-height:44px;border-radius:5px;font-size:16px}.filter-fields .check{flex-direction:row;align-items:center;min-height:44px;font-size:14px}.check input{width:18px;height:18px;accent-color:#a95665}.result-line{max-width:1160px;margin:0 auto;padding:0 20px 12px;display:flex;justify-content:space-between;align-items:center;color:#b8aaa4;font-size:12px}.catalog{max-width:1160px;margin:0 auto 36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));align-items:start;gap:24px 12px;padding:0 12px}.entry{min-width:0}.entry-bar{width:360px;max-width:100%;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:0 10px;color:#bbaaa3;font-size:11px;letter-spacing:1px}.favorite{border:0;background:transparent;color:#bbaaa3;min-width:44px;min-height:36px;padding:8px;font-size:12px;letter-spacing:0}.favorite[aria-pressed=true]{color:#efb2ba}.catalog .viz-dotted-background{background:transparent}.catalog article footer{margin-top:auto}.catalog .art-pending{display:flex;align-items:center;justify-content:center;background:#211e23;color:#94858a;font:12px Arial,sans-serif;letter-spacing:1px}.catalog article button{cursor:pointer}.empty{text-align:center;grid-column:1/-1;padding:60px 20px;color:#c0aca7}.empty h2{font:24px Georgia,serif;color:#eee9e2}.app-footer{max-width:1160px;margin:0 auto;padding:0 20px 30px;color:#9c8e87;font-size:12px;line-height:1.6}.rules-dialog{padding:0;border:1px solid #65504e;border-radius:12px;background:#18191c;color:#eee9e2;width:min(600px,calc(100% - 24px));max-height:90dvh}.rules-dialog::backdrop{background:#000b}.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 20px;background:#211d21;position:sticky;top:0;border-bottom:1px solid #55423e;z-index:1}.dialog-head h2{font:26px Georgia,serif;margin:0}.dialog-sub{font-size:12px;color:#c0a6a3;margin-top:6px}.dialog-content{padding:20px;font-size:15px;line-height:1.65}.dialog-content .leap-strip{display:flex;justify-content:space-between;gap:12px;background:#252126;padding:12px;margin-bottom:20px;font-size:14px}.dialog-content p{margin:0 0 16px}.dialog-content b{font-weight:600}.dialog-content .leap-rules{padding:0}.dialog-source{padding:0 20px 20px;font-size:12px;color:#b6a29b}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}@media(max-width:600px){.app-head{padding:20px 16px 14px}.app-brand{display:block}.app-brand span{display:block;margin-top:8px}.app-brand h1{font-size:26px}.catalog{padding:0 8px;gap:22px}.filter-fields label{flex:1;min-width:120px}.filter-fields .check{min-width:100%}.rules-dialog{width:100%;max-width:none;height:100dvh;max-height:100dvh;margin:0;border:0;border-radius:0}.dialog-head{padding-top:max(16px,env(safe-area-inset-top))}.dialog-content{padding:18px}.dialog-source{padding-bottom:max(20px,env(safe-area-inset-bottom))}}
+</style>
+<style>.search-line,.app-filters{display:none}.app-head{max-width:700px;padding-bottom:8px}.app-head p{margin-bottom:8px}.back-link{display:inline-flex;align-items:center;min-height:44px;color:#ddb4b9;text-decoration:none;margin-bottom:8px}.catalog{max-width:400px;grid-template-columns:1fr}.catalog .entry-bar{justify-content:flex-end}.catalog .entry-bar>span{display:none}#browse{max-width:660px;margin:0 auto;padding:8px 16px 28px}#browse h2{font:400 24px Georgia,serif;margin:10px 0 20px}#browse h3{font:400 14px Arial,sans-serif;letter-spacing:4px;color:#cc838b;margin:28px 4px 10px}.browse-link{display:flex;flex-direction:column;gap:7px;padding:18px 16px;border-bottom:1px solid #51433d;text-decoration:none;color:#eee9e2;min-height:76px}.browse-link strong{font:400 21px Georgia,serif}.browse-link span,.browse-note{font-size:13px;line-height:1.5;color:#bbaaa3}.browse-link[href]:hover{background:#252126}.browse-link[href] strong:after{content:'›';float:right;color:#c48b94}.planned{opacity:.55}.app-footer{max-width:660px}#offline-status{color:#b5a2a1}@media(max-width:600px){.app-brand span{display:none}.app-head{padding-top:max(12px,env(safe-area-inset-top))}.app-head p{font-size:12px}.app-brand h1{font-size:24px}}
+</style></head>
+<body>
+<header class="app-head">
+ <div class="app-brand"><h1>Blood & Discipline</h1><span>POWERS & RITUALS</span></div>
+ <p>Your table reference. Find a card, check the effect, open the full rules when needed.</p>
+ <div class="search-line"><label class="sr-only" for="search">Search powers, rituals and rules</label><input id="search" type="search" placeholder="Search names or rules…" autocomplete="off"><button class="app-button" id="reset" type="button">Reset</button></div>
+ <details class="app-filters"><summary id="filter-summary">Filters</summary><div class="filter-fields">
+  <label>Discipline<select id="discipline"><option value="">All disciplines</option></select></label>
+  <label>Type<select id="kind"><option value="">Powers & rituals</option><option>Power</option><option>Ritual</option></select></label>
+  <label>Level<select id="level"><option value="">All levels</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+  <label class="check"><input id="favorites" type="checkbox">Saved cards only</label>
+ </div></details>
+</header>
+<div class="result-line"><span id="count" role="status" aria-live="polite"></span><span>Name A–Z</span></div>
+<main id="catalog" class="catalog" aria-label="Cards"></main>
+<footer class="app-footer">Initial collection · 12 cards from the Corebook. Artwork selection is pending.<br>Saved cards stay in this browser when local storage is available.</footer>
+<dialog id="rules" class="rules-dialog" aria-labelledby="rules-title"><div class="dialog-head"><div><h2 id="rules-title"></h2><div id="rules-sub" class="dialog-sub"></div></div><button class="app-button" id="close" type="button" autofocus>Close</button></div><div id="rules-content" class="dialog-content"></div><div id="rules-source" class="dialog-source"></div></dialog>
+<template id="template-soaring-leap"><div id="leap-english" class="viz-dotted-background" aria-label="Soaring Leap card" data-previous-label="Previous" data-next-label="Next">
+  <section data-variant="Illustrated">
+    <div class="leap-stage">
+      <article class="leap-card" aria-label="Soaring Leap, Potence 1">
+        <header><span>POTENCE</span><span class="dots" aria-label="Level 1 of 5">● <b>○ ○ ○ ○</b></span></header>
+        <div class="leap-title"><h2>Soaring Leap</h2></div>
+        <div class="leap-art art-pending">Artwork pending</div>
+        <div class="leap-strip"><strong>Free</strong><strong>Passive</strong></div>
+        <div class="leap-rules"><p class="leap-flavor">Supernatural strength lets you leap far higher and farther than any mortal.</p><div class="leap-distances"><div><small>VERTICALLY</small><strong>3 × Potence</strong><span>meters</span></div><div><small>HORIZONTALLY</small><strong>5 × Potence</strong><span>meters</span></div></div><p class="leap-key">No run-up required.</p></div>
+        <footer><span>Art pending</span><span>Corebook, p. 264</span></footer>
+      </article>
+    </div>
+  </section>
+</div>
+<style>
+#leap-english .leap-stage{padding:24px 12px;min-height:668px;display:flex;justify-content:center;align-items:center;box-sizing:border-box}
+#leap-english .leap-card{width:360px;max-width:100%;min-height:610px;box-sizing:border-box;background:#18191c;color:#eee9e2;border:1px solid #59504a;border-radius:14px;padding:12px;box-shadow:0 14px 32px #0005;display:flex;flex-direction:column;font-family:Arial,sans-serif;overflow:hidden}
+#leap-english header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;color:#d6c4b7;font-size:12px;letter-spacing:2px;border-bottom:1px solid #55423e}
+#leap-english .dots{color:#cb6669;letter-spacing:1px;white-space:nowrap}
+#leap-english .dots b{color:#82736b;font-weight:400}
+#leap-english .leap-title{padding:16px 10px 15px}
+#leap-english h2{font-family:Georgia,serif;font-size:32px;line-height:1.1;font-weight:400;margin:0 0 9px;letter-spacing:-.8px}
+#leap-english .leap-title>span{font-size:10px;letter-spacing:1.3px;color:#b7a69a}
+#leap-english .leap-art{height:202px;overflow:hidden;border-top:1px solid #51433d;border-bottom:3px solid #7d313a}
+#leap-english .leap-art img{width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block}
+#leap-english .leap-strip{display:flex;justify-content:space-between;gap:12px;padding:13px 10px;background:#252126;font-size:10px;letter-spacing:1px;color:#bbaaa1}
+#leap-english .leap-strip strong{display:block;color:#f0e8e0;font-size:14px;letter-spacing:0;font-weight:500;margin-top:5px}
+#leap-english .leap-rules{padding:17px 10px 14px;flex:1}
+#leap-english p{margin:0;font-size:14px;line-height:1.5}
+#leap-english .leap-flavor{font-family:Georgia,serif;font-style:italic;color:#c7bcb1}
+#leap-english .leap-distances{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+#leap-english .leap-distances>div{display:flex;flex-direction:column;gap:5px}
+#leap-english .leap-distances>div+div{border-left:1px solid #534039;padding-left:17px}
+#leap-english .leap-distances small{font-size:10px;letter-spacing:1.4px;color:#c58b8e}
+#leap-english .leap-distances strong{font-family:Georgia,serif;font-size:20px;font-weight:400;white-space:nowrap}
+#leap-english .leap-distances span{font-size:12px;color:#bbaea3}
+#leap-english .leap-key{color:#f1e9df}
+#leap-english footer{border-top:1px solid #51433d;padding:12px 10px 2px;display:flex;flex-direction:column;gap:6px;color:#ad9f95;font-size:10px;letter-spacing:.5px}
+#leap-english .leap-type .leap-title{padding:32px 10px 25px;border-bottom:3px solid #7d313a}
+#leap-english .leap-type h2{font-size:56px;margin:24px 0 0;line-height:.98}
+#leap-english .leap-type .leap-rules{padding-top:25px}
+#leap-english .leap-type .leap-distances{margin:30px 0}
+#leap-english .leap-type .leap-strip{margin-bottom:14px}
+@media(max-width:380px){#leap-english .leap-stage{padding:18px 4px}#leap-english .leap-card{padding:9px}#leap-english .leap-distances strong{font-size:18px}}
+#leap-english .leap-stage{padding:8px 4px;min-height:0}
+#leap-english .leap-title h2{margin-bottom:0}
+#leap-english .leap-strip strong{margin-top:0}
+#leap-english footer{flex-direction:row;justify-content:space-between;align-items:center;gap:6px;font-size:8px;letter-spacing:0;white-space:nowrap}
+</style>
+</template>
+<template id="template-unliving-hive"><div id="hive-english" class="viz-dotted-background">
+ <div class="leap-stage">
+  <article class="leap-card" aria-label="Unliving Hive, Animalism 3, Obfuscate 2">
+   <header><span>ANIMALISM</span><span class="dots" aria-label="Level 3 of 5">● ● ● <b>○ ○</b></span></header>
+   <div class="leap-title"><h2>Unliving Hive</h2><span>AMALGAM · OBFUSCATE ● ●</span></div>
+   <div id="hive-front">
+    <div class="leap-art art-pending">Artwork pending</div>
+    <div class="leap-strip"><strong>No additional cost</strong><strong>Passive</strong></div>
+    <div class="leap-rules">
+     <p class="leap-flavor">Extend Animalism to insect swarms. Bind a swarm as your famulus and shelter it inside your body.</p>
+     <div class="hive-uses">
+      <p><b>Spy</b> through your swarm.</p>
+      <p><b>Distract</b> a target by swarming them.</p>
+      <p><b>Intimidate</b> mortals with insects.</p>
+     </div>
+    </div>
+   </div>
+   <div id="hive-details" hidden>
+    <div class="leap-strip"><strong>No additional cost</strong><strong>Passive</strong></div>
+    <div class="leap-rules hive-full">
+     <p><b>Animalism.</b> Powers restricted to vertebrates also work on insect swarms. Treat each swarm as one creature.</p>
+     <p><b>Famulus.</b> You may bind a swarm as a famulus and let it nest inside your body. Tiny amounts of your Blood sustain it indefinitely. While inside, it is hidden from anything less than X-rays.</p>
+     <p><b>Combat.</b> Swarms deal little damage. They have Health 5 and an 8-dice pool to resist attacks. Brawl deals Superficial damage; fire and insecticide deal Aggravated damage.</p>
+     <p><b>Spying.</b> Use your swarm for surveillance through your applicable Animalism powers.</p>
+     <p><b>Distraction.</b> One swarmed target suffers a two-dice penalty on any roll.</p>
+     <p><b>Intimidation.</b> Add 1–3 dice to Intimidation pools against mortals, depending on the insects and the target’s phobias.</p>
+     <p><b>Other uses.</b> Agree on creative applications with the Storyteller.</p>
+    </div>
+   </div>
+   <div class="hive-actions"><button type="button" class="cursor-interaction" id="hive-toggle" aria-expanded="false" aria-controls="hive-details">Full rules</button></div>
+   <footer><span>Art pending</span><span>Corebook, pp. 246–247</span></footer>
+  </article>
+ </div>
+</div>
+<style>
+
+#hive-english .leap-stage{padding:24px 12px;min-height:668px;display:flex;justify-content:center;align-items:center;box-sizing:border-box}
+#hive-english .leap-card{width:360px;max-width:100%;min-height:610px;box-sizing:border-box;background:#18191c;color:#eee9e2;border:1px solid #59504a;border-radius:14px;padding:12px;box-shadow:0 14px 32px #0005;display:flex;flex-direction:column;font-family:Arial,sans-serif;overflow:hidden}
+#hive-english header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;color:#d6c4b7;font-size:12px;letter-spacing:2px;border-bottom:1px solid #55423e}
+#hive-english .dots{color:#cb6669;letter-spacing:1px;white-space:nowrap}
+#hive-english .dots b{color:#82736b;font-weight:400}
+#hive-english .leap-title{padding:16px 10px 15px}
+#hive-english h2{font-family:Georgia,serif;font-size:32px;line-height:1.1;font-weight:400;margin:0 0 9px;letter-spacing:-.8px}
+#hive-english .leap-title>span{font-size:10px;letter-spacing:1.3px;color:#b7a69a}
+#hive-english .leap-art{height:202px;overflow:hidden;border-top:1px solid #51433d;border-bottom:3px solid #7d313a}
+#hive-english .leap-art img{width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block}
+#hive-english .leap-strip{display:flex;justify-content:space-between;gap:12px;padding:13px 10px;background:#252126;font-size:10px;letter-spacing:1px;color:#bbaaa1}
+#hive-english .leap-strip strong{display:block;color:#f0e8e0;font-size:14px;letter-spacing:0;font-weight:500;margin-top:5px}
+#hive-english .leap-rules{padding:17px 10px 14px;flex:1}
+#hive-english p{margin:0;font-size:14px;line-height:1.5}
+#hive-english .leap-flavor{font-family:Georgia,serif;font-style:italic;color:#c7bcb1}
+#hive-english .leap-distances{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+#hive-english .leap-distances>div{display:flex;flex-direction:column;gap:5px}
+#hive-english .leap-distances>div+div{border-left:1px solid #534039;padding-left:17px}
+#hive-english .leap-distances small{font-size:10px;letter-spacing:1.4px;color:#c58b8e}
+#hive-english .leap-distances strong{font-family:Georgia,serif;font-size:20px;font-weight:400;white-space:nowrap}
+#hive-english .leap-distances span{font-size:12px;color:#bbaea3}
+#hive-english .leap-key{color:#f1e9df}
+#hive-english footer{border-top:1px solid #51433d;padding:12px 10px 2px;display:flex;flex-direction:column;gap:6px;color:#ad9f95;font-size:10px;letter-spacing:.5px}
+#hive-english .leap-type .leap-title{padding:32px 10px 25px;border-bottom:3px solid #7d313a}
+#hive-english .leap-type h2{font-size:56px;margin:24px 0 0;line-height:.98}
+#hive-english .leap-type .leap-rules{padding-top:25px}
+#hive-english .leap-type .leap-distances{margin:30px 0}
+#hive-english .leap-type .leap-strip{margin-bottom:14px}
+@media(max-width:380px){#hive-english .leap-stage{padding:18px 4px}#hive-english .leap-card{padding:9px}#hive-english .leap-distances strong{font-size:18px}}
+#hive-english .leap-stage{padding:8px 4px;min-height:0}
+#hive-english .leap-title h2{margin-bottom:0}
+#hive-english .leap-strip strong{margin-top:0}
+#hive-english footer{flex-direction:row;justify-content:space-between;align-items:center;gap:6px;font-size:8px;letter-spacing:0;white-space:nowrap}
+
+#hive-english #hive-front{display:flex;flex-direction:column;flex:1}
+#hive-english .hive-uses{margin-top:14px}
+#hive-english .hive-uses p{margin-top:5px}
+#hive-english .hive-uses b,#hive-english .hive-full b{font-weight:500;color:#eee9e2}
+#hive-english .hive-actions{margin-top:auto;padding:0 10px 10px}
+#hive-english button{width:100%;min-height:44px;border:1px solid #66504c;background:#302327;color:#f0d9d6;border-radius:4px;font:13px Arial,sans-serif}
+#hive-english button:hover{background:#442a31}
+#hive-english button:focus-visible{outline:2px solid #dfb2b7;outline-offset:3px}
+#hive-english .hive-full p{margin-bottom:14px}
+#hive-english [hidden]{display:none!important}
+</style>
+
+</template>
+<template id="template-blood-walk"><div id="blood-walk" class="viz-dotted-background">
+ <div class="leap-stage">
+  <article class="leap-card" aria-label="Blood Walk, level 1 Blood Sorcery ritual">
+   <header><span>BLOOD SORCERY</span><span class="dots" aria-label="Level 1 of 5">● <b>○ ○ ○ ○</b></span></header>
+   <div class="leap-title"><h2>Blood Walk</h2><span>RITUAL</span></div>
+   <div id="blood-front">
+    <div class="leap-art art-pending">Artwork pending</div>
+    <div class="leap-strip"><strong>1 Rouse Check</strong><strong>~1 hour to cast</strong></div>
+    <div class="leap-rules">
+     <p class="leap-flavor">Read a vampire’s Blood to uncover their identity and lineage.</p>
+     <div class="blood-results">
+      <p><b>Win:</b> learn their name, generation, and sire.</p>
+      <p><b>Critical win:</b> also reveal active Blood Bonds, as regnant or thrall.</p>
+     </div>
+    </div>
+   </div>
+   <div id="blood-details" hidden>
+    <div class="leap-strip"><strong>1 Rouse Check</strong><strong>~1 hour to cast</strong></div>
+    <div class="leap-rules blood-full">
+     <p><b>Subject.</b> A vampire. This ritual expands on the information provided by A Taste for Blood.</p>
+     <p><b>Ingredients.</b> A silver cup filled with the subject’s Blood: one Rouse Check’s worth. This sample is required in addition to your own casting cost.</p>
+     <p><b>Process.</b> Mix your Blood with the subject’s and repeat an incantation over the cup for roughly one hour.</p>
+     <p><b>Roll.</b> Intelligence + Blood Sorcery, Difficulty 2.</p>
+     <p><b>Win.</b> Learn the subject’s name and generation, and the identity of their sire.</p>
+     <p><b>Critical win.</b> Also discover any active Blood Bonds involving the subject, whether they are the regnant or the thrall.</p>
+    </div>
+   </div>
+   <div class="blood-actions"><button type="button" class="cursor-interaction" id="blood-toggle" aria-expanded="false" aria-controls="blood-details">Full rules</button></div>
+   <footer><span>Art pending</span><span>Corebook, p. 276</span></footer>
+  </article>
+ </div>
+</div>
+<style>
+
+#blood-walk .leap-stage{padding:24px 12px;min-height:668px;display:flex;justify-content:center;align-items:center;box-sizing:border-box}
+#blood-walk .leap-card{width:360px;max-width:100%;min-height:610px;box-sizing:border-box;background:#18191c;color:#eee9e2;border:1px solid #59504a;border-radius:14px;padding:12px;box-shadow:0 14px 32px #0005;display:flex;flex-direction:column;font-family:Arial,sans-serif;overflow:hidden}
+#blood-walk header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;color:#d6c4b7;font-size:12px;letter-spacing:2px;border-bottom:1px solid #55423e}
+#blood-walk .dots{color:#cb6669;letter-spacing:1px;white-space:nowrap}
+#blood-walk .dots b{color:#82736b;font-weight:400}
+#blood-walk .leap-title{padding:16px 10px 15px}
+#blood-walk h2{font-family:Georgia,serif;font-size:32px;line-height:1.1;font-weight:400;margin:0 0 9px;letter-spacing:-.8px}
+#blood-walk .leap-title>span{font-size:10px;letter-spacing:1.3px;color:#b7a69a}
+#blood-walk .leap-art{height:202px;overflow:hidden;border-top:1px solid #51433d;border-bottom:3px solid #7d313a}
+#blood-walk .leap-art img{width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block}
+#blood-walk .leap-strip{display:flex;justify-content:space-between;gap:12px;padding:13px 10px;background:#252126;font-size:10px;letter-spacing:1px;color:#bbaaa1}
+#blood-walk .leap-strip strong{display:block;color:#f0e8e0;font-size:14px;letter-spacing:0;font-weight:500;margin-top:5px}
+#blood-walk .leap-rules{padding:17px 10px 14px;flex:1}
+#blood-walk p{margin:0;font-size:14px;line-height:1.5}
+#blood-walk .leap-flavor{font-family:Georgia,serif;font-style:italic;color:#c7bcb1}
+#blood-walk .leap-distances{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+#blood-walk .leap-distances>div{display:flex;flex-direction:column;gap:5px}
+#blood-walk .leap-distances>div+div{border-left:1px solid #534039;padding-left:17px}
+#blood-walk .leap-distances small{font-size:10px;letter-spacing:1.4px;color:#c58b8e}
+#blood-walk .leap-distances strong{font-family:Georgia,serif;font-size:20px;font-weight:400;white-space:nowrap}
+#blood-walk .leap-distances span{font-size:12px;color:#bbaea3}
+#blood-walk .leap-key{color:#f1e9df}
+#blood-walk footer{border-top:1px solid #51433d;padding:12px 10px 2px;display:flex;flex-direction:column;gap:6px;color:#ad9f95;font-size:10px;letter-spacing:.5px}
+#blood-walk .leap-type .leap-title{padding:32px 10px 25px;border-bottom:3px solid #7d313a}
+#blood-walk .leap-type h2{font-size:56px;margin:24px 0 0;line-height:.98}
+#blood-walk .leap-type .leap-rules{padding-top:25px}
+#blood-walk .leap-type .leap-distances{margin:30px 0}
+#blood-walk .leap-type .leap-strip{margin-bottom:14px}
+@media(max-width:380px){#blood-walk .leap-stage{padding:18px 4px}#blood-walk .leap-card{padding:9px}#blood-walk .leap-distances strong{font-size:18px}}
+#blood-walk .leap-stage{padding:8px 4px;min-height:0}
+#blood-walk .leap-title h2{margin-bottom:0}
+#blood-walk .leap-strip strong{margin-top:0}
+#blood-walk footer{flex-direction:row;justify-content:space-between;align-items:center;gap:6px;font-size:8px;letter-spacing:0;white-space:nowrap}
+
+#blood-walk #blood-front{display:flex;flex-direction:column;flex:1}
+#blood-walk .blood-results{margin-top:14px}
+#blood-walk .blood-results p{margin-top:8px}
+#blood-walk b{font-weight:500}
+#blood-walk .blood-actions{margin-top:auto;padding:0 10px 10px}
+#blood-walk button{width:100%;min-height:44px;border:1px solid #66504c;background:#302327;color:#f0d9d6;border-radius:4px;font:13px Arial,sans-serif}
+#blood-walk button:hover{background:#442a31}
+#blood-walk button:focus-visible{outline:2px solid #dfb2b7;outline-offset:3px}
+#blood-walk .blood-full p{margin-bottom:14px}
+#blood-walk footer a{color:inherit;text-decoration:none}
+#blood-walk footer a:hover{text-decoration:underline}
+#blood-walk [hidden]{display:none!important}
+</style>
+
+</template>
+<template id="template-lethal-body"><div id="lethal-body" class="viz-dotted-background">
+ <div class="leap-stage"><article class="leap-card" aria-label="Lethal Body, Potence 1">
+  <header><span>POTENCE</span><span class="dots" aria-label="Level 1 of 5">● <b>○ ○ ○ ○</b></span></header>
+  <div class="leap-title"><h2>Lethal Body</h2></div>
+  <div class="leap-art art-pending">Artwork pending</div>
+  <div class="leap-strip"><strong>Free</strong><strong>Passive</strong></div>
+  <div class="leap-rules">
+   <p class="leap-flavor">Tear flesh and break bones with your bare hands.</p>
+   <div class="power-text">
+    <p>Your unarmed attacks can deal <b>Aggravated Health damage to mortals</b>, if you choose.</p>
+    <p>These attacks also ignore <b>1 level of armor per dot of Potence</b>.</p>
+   </div>
+  </div>
+  <footer><span>Art pending</span><span>Corebook, p. 264</span></footer>
+ </article></div>
+</div>
+<style>
+
+#lethal-body .leap-stage{padding:24px 12px;min-height:668px;display:flex;justify-content:center;align-items:center;box-sizing:border-box}
+#lethal-body .leap-card{width:360px;max-width:100%;min-height:610px;box-sizing:border-box;background:#18191c;color:#eee9e2;border:1px solid #59504a;border-radius:14px;padding:12px;box-shadow:0 14px 32px #0005;display:flex;flex-direction:column;font-family:Arial,sans-serif;overflow:hidden}
+#lethal-body header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;color:#d6c4b7;font-size:12px;letter-spacing:2px;border-bottom:1px solid #55423e}
+#lethal-body .dots{color:#cb6669;letter-spacing:1px;white-space:nowrap}
+#lethal-body .dots b{color:#82736b;font-weight:400}
+#lethal-body .leap-title{padding:16px 10px 15px}
+#lethal-body h2{font-family:Georgia,serif;font-size:32px;line-height:1.1;font-weight:400;margin:0 0 9px;letter-spacing:-.8px}
+#lethal-body .leap-title>span{font-size:10px;letter-spacing:1.3px;color:#b7a69a}
+#lethal-body .leap-art{height:202px;overflow:hidden;border-top:1px solid #51433d;border-bottom:3px solid #7d313a}
+#lethal-body .leap-art img{width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block}
+#lethal-body .leap-strip{display:flex;justify-content:space-between;gap:12px;padding:13px 10px;background:#252126;font-size:10px;letter-spacing:1px;color:#bbaaa1}
+#lethal-body .leap-strip strong{display:block;color:#f0e8e0;font-size:14px;letter-spacing:0;font-weight:500;margin-top:5px}
+#lethal-body .leap-rules{padding:17px 10px 14px;flex:1}
+#lethal-body p{margin:0;font-size:14px;line-height:1.5}
+#lethal-body .leap-flavor{font-family:Georgia,serif;font-style:italic;color:#c7bcb1}
+#lethal-body .leap-distances{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+#lethal-body .leap-distances>div{display:flex;flex-direction:column;gap:5px}
+#lethal-body .leap-distances>div+div{border-left:1px solid #534039;padding-left:17px}
+#lethal-body .leap-distances small{font-size:10px;letter-spacing:1.4px;color:#c58b8e}
+#lethal-body .leap-distances strong{font-family:Georgia,serif;font-size:20px;font-weight:400;white-space:nowrap}
+#lethal-body .leap-distances span{font-size:12px;color:#bbaea3}
+#lethal-body .leap-key{color:#f1e9df}
+#lethal-body footer{border-top:1px solid #51433d;padding:12px 10px 2px;display:flex;flex-direction:column;gap:6px;color:#ad9f95;font-size:10px;letter-spacing:.5px}
+#lethal-body .leap-type .leap-title{padding:32px 10px 25px;border-bottom:3px solid #7d313a}
+#lethal-body .leap-type h2{font-size:56px;margin:24px 0 0;line-height:.98}
+#lethal-body .leap-type .leap-rules{padding-top:25px}
+#lethal-body .leap-type .leap-distances{margin:30px 0}
+#lethal-body .leap-type .leap-strip{margin-bottom:14px}
+@media(max-width:380px){#lethal-body .leap-stage{padding:18px 4px}#lethal-body .leap-card{padding:9px}#lethal-body .leap-distances strong{font-size:18px}}
+#lethal-body .leap-stage{padding:8px 4px;min-height:0}
+#lethal-body .leap-title h2{margin-bottom:0}
+#lethal-body .leap-strip strong{margin-top:0}
+#lethal-body footer{flex-direction:row;justify-content:space-between;align-items:center;gap:6px;font-size:8px;letter-spacing:0;white-space:nowrap}
+
+#lethal-body .power-text{margin-top:18px}
+#lethal-body .power-text p{margin-bottom:12px}
+#lethal-body b{font-weight:500;color:#eee9e2}
+#lethal-body footer a{color:inherit;text-decoration:none}
+#lethal-body footer a:hover{text-decoration:underline}
+</style>
+</template>
+<template id="template-eyes-of-the-beast"><div id="beast-eyes" class="viz-dotted-background">
+ <div class="leap-stage"><article class="leap-card" aria-label="Eyes of the Beast, Protean 1">
+  <header><span>PROTEAN</span><span class="dots" aria-label="Level 1 of 5">● <b>○ ○ ○ ○</b></span></header>
+  <div class="leap-title"><h2>Eyes of the Beast</h2></div>
+  <div class="leap-art art-pending">Artwork pending</div>
+  <div class="leap-strip"><strong>Free</strong><strong>As long as desired</strong></div>
+  <div class="leap-rules">
+   <p class="leap-flavor">Your eyes glow an unnatural red, letting you see in total darkness.</p>
+   <div class="power-text">
+    <p>Ignore all sight penalties from darkness, <b>including supernatural darkness</b>.</p>
+    <p>While active, gain <b>+2 dice to Intimidation against mortals</b>.</p>
+    <p>No activation roll required.</p>
+   </div>
+  </div>
+  <footer><span>Art pending</span><span>Corebook, p. 269</span></footer>
+ </article></div>
+</div>
+<style>
+
+#beast-eyes .leap-stage{padding:24px 12px;min-height:668px;display:flex;justify-content:center;align-items:center;box-sizing:border-box}
+#beast-eyes .leap-card{width:360px;max-width:100%;min-height:610px;box-sizing:border-box;background:#18191c;color:#eee9e2;border:1px solid #59504a;border-radius:14px;padding:12px;box-shadow:0 14px 32px #0005;display:flex;flex-direction:column;font-family:Arial,sans-serif;overflow:hidden}
+#beast-eyes header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;color:#d6c4b7;font-size:12px;letter-spacing:2px;border-bottom:1px solid #55423e}
+#beast-eyes .dots{color:#cb6669;letter-spacing:1px;white-space:nowrap}
+#beast-eyes .dots b{color:#82736b;font-weight:400}
+#beast-eyes .leap-title{padding:16px 10px 15px}
+#beast-eyes h2{font-family:Georgia,serif;font-size:32px;line-height:1.1;font-weight:400;margin:0 0 9px;letter-spacing:-.8px}
+#beast-eyes .leap-title>span{font-size:10px;letter-spacing:1.3px;color:#b7a69a}
+#beast-eyes .leap-art{height:202px;overflow:hidden;border-top:1px solid #51433d;border-bottom:3px solid #7d313a}
+#beast-eyes .leap-art img{width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block}
+#beast-eyes .leap-strip{display:flex;justify-content:space-between;gap:12px;padding:13px 10px;background:#252126;font-size:10px;letter-spacing:1px;color:#bbaaa1}
+#beast-eyes .leap-strip strong{display:block;color:#f0e8e0;font-size:14px;letter-spacing:0;font-weight:500;margin-top:5px}
+#beast-eyes .leap-rules{padding:17px 10px 14px;flex:1}
+#beast-eyes p{margin:0;font-size:14px;line-height:1.5}
+#beast-eyes .leap-flavor{font-family:Georgia,serif;font-style:italic;color:#c7bcb1}
+#beast-eyes .leap-distances{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+#beast-eyes .leap-distances>div{display:flex;flex-direction:column;gap:5px}
+#beast-eyes .leap-distances>div+div{border-left:1px solid #534039;padding-left:17px}
+#beast-eyes .leap-distances small{font-size:10px;letter-spacing:1.4px;color:#c58b8e}
+#beast-eyes .leap-distances strong{font-family:Georgia,serif;font-size:20px;font-weight:400;white-space:nowrap}
+#beast-eyes .leap-distances span{font-size:12px;color:#bbaea3}
+#beast-eyes .leap-key{color:#f1e9df}
+#beast-eyes footer{border-top:1px solid #51433d;padding:12px 10px 2px;display:flex;flex-direction:column;gap:6px;color:#ad9f95;font-size:10px;letter-spacing:.5px}
+#beast-eyes .leap-type .leap-title{padding:32px 10px 25px;border-bottom:3px solid #7d313a}
+#beast-eyes .leap-type h2{font-size:56px;margin:24px 0 0;line-height:.98}
+#beast-eyes .leap-type .leap-rules{padding-top:25px}
+#beast-eyes .leap-type .leap-distances{margin:30px 0}
+#beast-eyes .leap-type .leap-strip{margin-bottom:14px}
+@media(max-width:380px){#beast-eyes .leap-stage{padding:18px 4px}#beast-eyes .leap-card{padding:9px}#beast-eyes .leap-distances strong{font-size:18px}}
+#beast-eyes .leap-stage{padding:8px 4px;min-height:0}
+#beast-eyes .leap-title h2{margin-bottom:0}
+#beast-eyes .leap-strip strong{margin-top:0}
+#beast-eyes footer{flex-direction:row;justify-content:space-between;align-items:center;gap:6px;font-size:8px;letter-spacing:0;white-space:nowrap}
+
+#beast-eyes .power-text{margin-top:18px}
+#beast-eyes .power-text p{margin-bottom:10px}
+#beast-eyes b{font-weight:500;color:#eee9e2}
+#beast-eyes footer a{color:inherit;text-decoration:none}
+#beast-eyes footer a:hover{text-decoration:underline}
+</style>
+</template>
+<template id="template-clinging-of-the-insect"><div id="insect-clinging" class="viz-dotted-background">
+ <div class="leap-stage"><article class="leap-card" aria-label="Clinging of the Insect, level 1 Blood Sorcery ritual">
+  <header><span>BLOOD SORCERY</span><span class="dots" aria-label="Level 1 of 5">● <b>○ ○ ○ ○</b></span></header>
+  <div class="leap-title"><h2>Clinging of the Insect</h2><span>RITUAL</span></div>
+  <div id="insect-front">
+   <div class="leap-art art-pending">Artwork pending</div>
+   <div class="leap-strip"><strong>1 Rouse Check</strong><strong>One scene</strong></div>
+   <div class="leap-rules">
+    <p class="leap-flavor">Cling to walls and ceilings like a spider.</p>
+    <div class="power-text">
+     <p>Use both hands and feet; move at <b>half your usual speed</b>.</p>
+     <p><b>Critical win:</b> lasts the whole night.</p>
+    </div>
+   </div>
+  </div>
+  <div id="insect-details" hidden>
+   <div class="leap-strip"><strong>1 Rouse Check</strong><strong>One scene</strong></div>
+   <div class="leap-rules power-full">
+    <p><b>Ingredients.</b> A living spider and a vial of your own Blood.</p>
+    <p><b>Process.</b> Crush the spider into the Blood, mix it, and drink the mixture. Drinking it does not restore any Hunger gained. Only the caster benefits; others gain nothing from drinking it.</p>
+    <p><b>Casting.</b> Five minutes. Roll Intelligence + Blood Sorcery, Difficulty 2.</p>
+    <p><b>Win.</b> Cling to walls and ceilings for one scene.</p>
+    <p><b>Critical win.</b> The effect lasts for the whole night.</p>
+    <p><b>Movement.</b> Both hands and feet must cling to the surface. Move at approximately half your normal speed.</p>
+   </div>
+  </div>
+  <div class="power-actions"><button type="button" class="cursor-interaction" id="insect-toggle" aria-expanded="false" aria-controls="insect-details">Full rules</button></div>
+  <footer><span>Art pending</span><span>Corebook, p. 276</span></footer>
+ </article></div>
+</div>
+<style>
+
+#insect-clinging .leap-stage{padding:24px 12px;min-height:668px;display:flex;justify-content:center;align-items:center;box-sizing:border-box}
+#insect-clinging .leap-card{width:360px;max-width:100%;min-height:610px;box-sizing:border-box;background:#18191c;color:#eee9e2;border:1px solid #59504a;border-radius:14px;padding:12px;box-shadow:0 14px 32px #0005;display:flex;flex-direction:column;font-family:Arial,sans-serif;overflow:hidden}
+#insect-clinging header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;color:#d6c4b7;font-size:12px;letter-spacing:2px;border-bottom:1px solid #55423e}
+#insect-clinging .dots{color:#cb6669;letter-spacing:1px;white-space:nowrap}
+#insect-clinging .dots b{color:#82736b;font-weight:400}
+#insect-clinging .leap-title{padding:16px 10px 15px}
+#insect-clinging h2{font-family:Georgia,serif;font-size:32px;line-height:1.1;font-weight:400;margin:0 0 9px;letter-spacing:-.8px}
+#insect-clinging .leap-title>span{font-size:10px;letter-spacing:1.3px;color:#b7a69a}
+#insect-clinging .leap-art{height:202px;overflow:hidden;border-top:1px solid #51433d;border-bottom:3px solid #7d313a}
+#insect-clinging .leap-art img{width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block}
+#insect-clinging .leap-strip{display:flex;justify-content:space-between;gap:12px;padding:13px 10px;background:#252126;font-size:10px;letter-spacing:1px;color:#bbaaa1}
+#insect-clinging .leap-strip strong{display:block;color:#f0e8e0;font-size:14px;letter-spacing:0;font-weight:500;margin-top:5px}
+#insect-clinging .leap-rules{padding:17px 10px 14px;flex:1}
+#insect-clinging p{margin:0;font-size:14px;line-height:1.5}
+#insect-clinging .leap-flavor{font-family:Georgia,serif;font-style:italic;color:#c7bcb1}
+#insect-clinging .leap-distances{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+#insect-clinging .leap-distances>div{display:flex;flex-direction:column;gap:5px}
+#insect-clinging .leap-distances>div+div{border-left:1px solid #534039;padding-left:17px}
+#insect-clinging .leap-distances small{font-size:10px;letter-spacing:1.4px;color:#c58b8e}
+#insect-clinging .leap-distances strong{font-family:Georgia,serif;font-size:20px;font-weight:400;white-space:nowrap}
+#insect-clinging .leap-distances span{font-size:12px;color:#bbaea3}
+#insect-clinging .leap-key{color:#f1e9df}
+#insect-clinging footer{border-top:1px solid #51433d;padding:12px 10px 2px;display:flex;flex-direction:column;gap:6px;color:#ad9f95;font-size:10px;letter-spacing:.5px}
+#insect-clinging .leap-type .leap-title{padding:32px 10px 25px;border-bottom:3px solid #7d313a}
+#insect-clinging .leap-type h2{font-size:56px;margin:24px 0 0;line-height:.98}
+#insect-clinging .leap-type .leap-rules{padding-top:25px}
+#insect-clinging .leap-type .leap-distances{margin:30px 0}
+#insect-clinging .leap-type .leap-strip{margin-bottom:14px}
+@media(max-width:380px){#insect-clinging .leap-stage{padding:18px 4px}#insect-clinging .leap-card{padding:9px}#insect-clinging .leap-distances strong{font-size:18px}}
+#insect-clinging .leap-stage{padding:8px 4px;min-height:0}
+#insect-clinging .leap-title h2{margin-bottom:0}
+#insect-clinging .leap-strip strong{margin-top:0}
+#insect-clinging footer{flex-direction:row;justify-content:space-between;align-items:center;gap:6px;font-size:8px;letter-spacing:0;white-space:nowrap}
+
+#insect-clinging #insect-front{display:flex;flex-direction:column;flex:1}
+#insect-clinging .power-text{margin-top:14px}
+#insect-clinging .power-text p{margin-top:8px}
+#insect-clinging b{font-weight:500}
+#insect-clinging .power-actions{margin-top:auto;padding:0 10px 10px}
+#insect-clinging button{width:100%;min-height:44px;border:1px solid #66504c;background:#302327;color:#f0d9d6;border-radius:4px;font:13px Arial,sans-serif}
+#insect-clinging button:hover{background:#442a31}
+#insect-clinging button:focus-visible{outline:2px solid #dfb2b7;outline-offset:3px}
+#insect-clinging .power-full p{margin-bottom:14px}
+#insect-clinging footer a{color:inherit;text-decoration:none}
+#insect-clinging footer a:hover{text-decoration:underline}
+#insect-clinging [hidden]{display:none!important}
+</style>
+
+</template>
+<template id="template-extinguish-vitae"><div id="extinguish-vitae" class="viz-dotted-background">
+ <div class="leap-stage"><article class="leap-card" aria-label="Extinguish Vitae, Blood Sorcery 2">
+  <header><span>BLOOD SORCERY</span><span class="dots" aria-label="Level 2 of 5">● ● <b>○ ○ ○</b></span></header>
+  <div class="leap-title"><h2>Extinguish Vitae</h2></div>
+  <div class="power-front">
+   <div class="leap-art art-pending">Artwork pending</div>
+   <div class="leap-strip"><strong>1 Rouse Check</strong><strong>—</strong></div>
+   <div class="leap-rules">
+    <p class="leap-flavor">Weaken another vampire’s Blood to stoke their Hunger.</p>
+    <div class="power-text">
+     <p><b>Intelligence + Blood Sorcery</b><br>vs Stamina + Composure.</p>
+     <p>One turn; target must be in sight.</p>
+     <p><b>Win:</b> +1 Hunger. <b>Critical:</b> +2.</p>
+    </div>
+   </div>
+  </div>
+  <div class="power-details" id="extinguish-details" hidden>
+   <div class="leap-strip"><strong>1 Rouse Check</strong><strong>—</strong></div>
+   <div class="leap-rules power-full">
+    <p><b>Target.</b> Another vampire in your line of sight.</p>
+    <p><b>Activation.</b> Concentrate for one turn while making a subtle gesture.</p>
+    <p><b>Contest.</b> Your Intelligence + Blood Sorcery vs the target’s Stamina + Composure.</p>
+    <p><b>Win.</b> Increase the target’s Hunger by 1. A critical win increases it by 2.</p>
+    <p><b>Detection.</b> If the victim can see you, they can identify you as the source by winning Intelligence + Occult vs your Wits + Subterfuge.</p>
+    <p><b>Duration.</b> Listed as N/A in the source; no timed effect is specified.</p>
+   </div>
+  </div>
+  <div class="power-actions"><button type="button" class="cursor-interaction" aria-expanded="false" aria-controls="extinguish-details">Full rules</button></div>
+  <footer><span>Art pending</span><span>Corebook, p. 273</span></footer>
+ </article></div>
+</div>
+<style>
+
+#extinguish-vitae .leap-stage{padding:24px 12px;min-height:668px;display:flex;justify-content:center;align-items:center;box-sizing:border-box}
+#extinguish-vitae .leap-card{width:360px;max-width:100%;min-height:610px;box-sizing:border-box;background:#18191c;color:#eee9e2;border:1px solid #59504a;border-radius:14px;padding:12px;box-shadow:0 14px 32px #0005;display:flex;flex-direction:column;font-family:Arial,sans-serif;overflow:hidden}
+#extinguish-vitae header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;color:#d6c4b7;font-size:12px;letter-spacing:2px;border-bottom:1px solid #55423e}
+#extinguish-vitae .dots{color:#cb6669;letter-spacing:1px;white-space:nowrap}
+#extinguish-vitae .dots b{color:#82736b;font-weight:400}
+#extinguish-vitae .leap-title{padding:16px 10px 15px}
+#extinguish-vitae h2{font-family:Georgia,serif;font-size:32px;line-height:1.1;font-weight:400;margin:0 0 9px;letter-spacing:-.8px}
+#extinguish-vitae .leap-title>span{font-size:10px;letter-spacing:1.3px;color:#b7a69a}
+#extinguish-vitae .leap-art{height:202px;overflow:hidden;border-top:1px solid #51433d;border-bottom:3px solid #7d313a}
+#extinguish-vitae .leap-art img{width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block}
+#extinguish-vitae .leap-strip{display:flex;justify-content:space-between;gap:12px;padding:13px 10px;background:#252126;font-size:10px;letter-spacing:1px;color:#bbaaa1}
+#extinguish-vitae .leap-strip strong{display:block;color:#f0e8e0;font-size:14px;letter-spacing:0;font-weight:500;margin-top:5px}
+#extinguish-vitae .leap-rules{padding:17px 10px 14px;flex:1}
+#extinguish-vitae p{margin:0;font-size:14px;line-height:1.5}
+#extinguish-vitae .leap-flavor{font-family:Georgia,serif;font-style:italic;color:#c7bcb1}
+#extinguish-vitae .leap-distances{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+#extinguish-vitae .leap-distances>div{display:flex;flex-direction:column;gap:5px}
+#extinguish-vitae .leap-distances>div+div{border-left:1px solid #534039;padding-left:17px}
+#extinguish-vitae .leap-distances small{font-size:10px;letter-spacing:1.4px;color:#c58b8e}
+#extinguish-vitae .leap-distances strong{font-family:Georgia,serif;font-size:20px;font-weight:400;white-space:nowrap}
+#extinguish-vitae .leap-distances span{font-size:12px;color:#bbaea3}
+#extinguish-vitae .leap-key{color:#f1e9df}
+#extinguish-vitae footer{border-top:1px solid #51433d;padding:12px 10px 2px;display:flex;flex-direction:column;gap:6px;color:#ad9f95;font-size:10px;letter-spacing:.5px}
+#extinguish-vitae .leap-type .leap-title{padding:32px 10px 25px;border-bottom:3px solid #7d313a}
+#extinguish-vitae .leap-type h2{font-size:56px;margin:24px 0 0;line-height:.98}
+#extinguish-vitae .leap-type .leap-rules{padding-top:25px}
+#extinguish-vitae .leap-type .leap-distances{margin:30px 0}
+#extinguish-vitae .leap-type .leap-strip{margin-bottom:14px}
+@media(max-width:380px){#extinguish-vitae .leap-stage{padding:18px 4px}#extinguish-vitae .leap-card{padding:9px}#extinguish-vitae .leap-distances strong{font-size:18px}}
+#extinguish-vitae .leap-stage{padding:8px 4px;min-height:0}
+#extinguish-vitae .leap-title h2{margin-bottom:0}
+#extinguish-vitae .leap-strip strong{margin-top:0}
+#extinguish-vitae footer{flex-direction:row;justify-content:space-between;align-items:center;gap:6px;font-size:8px;letter-spacing:0;white-space:nowrap}
+
+#extinguish-vitae .power-front{display:flex;flex-direction:column;flex:1}
+#extinguish-vitae .art-pending{display:flex;align-items:center;justify-content:center;background:#211e23;color:#94858a;font:12px Arial,sans-serif;letter-spacing:1px}
+#extinguish-vitae .power-text{margin-top:14px}
+#extinguish-vitae .power-text p{margin-top:8px}
+#extinguish-vitae b{font-weight:500}
+#extinguish-vitae .power-actions{margin-top:auto;padding:0 10px 10px}
+#extinguish-vitae button{width:100%;min-height:44px;border:1px solid #66504c;background:#302327;color:#f0d9d6;border-radius:4px;font:13px Arial,sans-serif}
+#extinguish-vitae button:hover{background:#442a31}
+#extinguish-vitae button:focus-visible{outline:2px solid #dfb2b7;outline-offset:3px}
+#extinguish-vitae .power-full p{margin-bottom:14px}
+#extinguish-vitae [hidden]{display:none!important}
+
+</style>
+
+</template>
+<template id="template-forgetful-mind"><div id="forgetful-mind" class="viz-dotted-background">
+ <div class="leap-stage"><article class="leap-card" aria-label="The Forgetful Mind, Dominate 3">
+  <header><span>DOMINATE</span><span class="dots" aria-label="Level 3 of 5">● ● ● <b>○ ○</b></span></header>
+  <div class="leap-title"><h2>The Forgetful Mind</h2></div>
+  <div class="power-front">
+   <div class="leap-art art-pending">Artwork pending</div>
+   <div class="leap-strip"><strong>1 Rouse Check</strong><strong>Indefinitely</strong></div>
+   <div class="leap-rules">
+    <p class="leap-flavor">Rewrite memories through spoken descriptions while holding the victim’s gaze and attention.</p>
+    <div class="power-text">
+     <p><b>Manipulation + Dominate</b><br>vs Intelligence + Resolve.</p>
+     <p>Add or remove one memory per point of margin. This does not read memories.</p>
+    </div>
+   </div>
+  </div>
+  <div class="power-details" id="forgetful-details" hidden>
+   <div class="leap-strip"><strong>1 Rouse Check</strong><strong>Indefinitely</strong></div>
+   <div class="leap-rules power-full">
+    <p><b>Requirements.</b> Maintain the victim’s gaze and full, uninterrupted attention. Describe the replacement memories aloud; the victim accepts them as their own.</p>
+    <p><b>Contest.</b> Your Manipulation + Dominate vs the victim’s Intelligence + Resolve.</p>
+    <p><b>Win.</b> Each point of margin lets you add or remove one memory.</p>
+    <p><b>Imperfect memories.</b> Ordinary successes produce vague recollections that can fall apart under close questioning.</p>
+    <p><b>Critical win.</b> The implanted memories are flawless, as convincing as genuine memories.</p>
+    <p><b>Limit.</b> You cannot inspect the victim’s original memories with this power. You must supply the replacement account yourself.</p>
+    <p><b>Duration.</b> Indefinite. The general rules and limitations of Dominate also apply (Corebook, pp. 254–255).</p>
+   </div>
+  </div>
+  <div class="power-actions"><button type="button" class="cursor-interaction" aria-expanded="false" aria-controls="forgetful-details">Full rules</button></div>
+  <footer><span>Art pending</span><span>Corebook, p. 257</span></footer>
+ </article></div>
+</div>
+<style>
+
+#forgetful-mind .leap-stage{padding:24px 12px;min-height:668px;display:flex;justify-content:center;align-items:center;box-sizing:border-box}
+#forgetful-mind .leap-card{width:360px;max-width:100%;min-height:610px;box-sizing:border-box;background:#18191c;color:#eee9e2;border:1px solid #59504a;border-radius:14px;padding:12px;box-shadow:0 14px 32px #0005;display:flex;flex-direction:column;font-family:Arial,sans-serif;overflow:hidden}
+#forgetful-mind header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;color:#d6c4b7;font-size:12px;letter-spacing:2px;border-bottom:1px solid #55423e}
+#forgetful-mind .dots{color:#cb6669;letter-spacing:1px;white-space:nowrap}
+#forgetful-mind .dots b{color:#82736b;font-weight:400}
+#forgetful-mind .leap-title{padding:16px 10px 15px}
+#forgetful-mind h2{font-family:Georgia,serif;font-size:32px;line-height:1.1;font-weight:400;margin:0 0 9px;letter-spacing:-.8px}
+#forgetful-mind .leap-title>span{font-size:10px;letter-spacing:1.3px;color:#b7a69a}
+#forgetful-mind .leap-art{height:202px;overflow:hidden;border-top:1px solid #51433d;border-bottom:3px solid #7d313a}
+#forgetful-mind .leap-art img{width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block}
+#forgetful-mind .leap-strip{display:flex;justify-content:space-between;gap:12px;padding:13px 10px;background:#252126;font-size:10px;letter-spacing:1px;color:#bbaaa1}
+#forgetful-mind .leap-strip strong{display:block;color:#f0e8e0;font-size:14px;letter-spacing:0;font-weight:500;margin-top:5px}
+#forgetful-mind .leap-rules{padding:17px 10px 14px;flex:1}
+#forgetful-mind p{margin:0;font-size:14px;line-height:1.5}
+#forgetful-mind .leap-flavor{font-family:Georgia,serif;font-style:italic;color:#c7bcb1}
+#forgetful-mind .leap-distances{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+#forgetful-mind .leap-distances>div{display:flex;flex-direction:column;gap:5px}
+#forgetful-mind .leap-distances>div+div{border-left:1px solid #534039;padding-left:17px}
+#forgetful-mind .leap-distances small{font-size:10px;letter-spacing:1.4px;color:#c58b8e}
+#forgetful-mind .leap-distances strong{font-family:Georgia,serif;font-size:20px;font-weight:400;white-space:nowrap}
+#forgetful-mind .leap-distances span{font-size:12px;color:#bbaea3}
+#forgetful-mind .leap-key{color:#f1e9df}
+#forgetful-mind footer{border-top:1px solid #51433d;padding:12px 10px 2px;display:flex;flex-direction:column;gap:6px;color:#ad9f95;font-size:10px;letter-spacing:.5px}
+#forgetful-mind .leap-type .leap-title{padding:32px 10px 25px;border-bottom:3px solid #7d313a}
+#forgetful-mind .leap-type h2{font-size:56px;margin:24px 0 0;line-height:.98}
+#forgetful-mind .leap-type .leap-rules{padding-top:25px}
+#forgetful-mind .leap-type .leap-distances{margin:30px 0}
+#forgetful-mind .leap-type .leap-strip{margin-bottom:14px}
+@media(max-width:380px){#forgetful-mind .leap-stage{padding:18px 4px}#forgetful-mind .leap-card{padding:9px}#forgetful-mind .leap-distances strong{font-size:18px}}
+#forgetful-mind .leap-stage{padding:8px 4px;min-height:0}
+#forgetful-mind .leap-title h2{margin-bottom:0}
+#forgetful-mind .leap-strip strong{margin-top:0}
+#forgetful-mind footer{flex-direction:row;justify-content:space-between;align-items:center;gap:6px;font-size:8px;letter-spacing:0;white-space:nowrap}
+
+#forgetful-mind .power-front{display:flex;flex-direction:column;flex:1}
+#forgetful-mind .art-pending{display:flex;align-items:center;justify-content:center;background:#211e23;color:#94858a;font:12px Arial,sans-serif;letter-spacing:1px}
+#forgetful-mind .power-text{margin-top:14px}
+#forgetful-mind .power-text p{margin-top:8px}
+#forgetful-mind b{font-weight:500}
+#forgetful-mind .power-actions{margin-top:auto;padding:0 10px 10px}
+#forgetful-mind button{width:100%;min-height:44px;border:1px solid #66504c;background:#302327;color:#f0d9d6;border-radius:4px;font:13px Arial,sans-serif}
+#forgetful-mind button:hover{background:#442a31}
+#forgetful-mind button:focus-visible{outline:2px solid #dfb2b7;outline-offset:3px}
+#forgetful-mind .power-full p{margin-bottom:14px}
+#forgetful-mind [hidden]{display:none!important}
+
+</style>
+
+</template>
+<template id="template-possession"><div id="possession-card" class="viz-dotted-background">
+ <div class="leap-stage"><article class="leap-card" aria-label="Possession, Auspex 5, Dominate 3">
+  <header><span>AUSPEX</span><span class="dots" aria-label="Level 5 of 5">● ● ● ● ●</span></header>
+  <div class="leap-title"><h2>Possession</h2><span>AMALGAM · DOMINATE ● ● ●</span></div>
+  <div class="power-front">
+   <div class="leap-art art-pending">Artwork pending</div>
+   <div class="leap-strip"><strong>2 Rouse Checks</strong><strong>Until ended</strong></div>
+   <div class="leap-rules">
+    <p class="leap-flavor">Take over a mortal’s body while your own lies helpless in a trance.</p>
+    <div class="power-text">
+     <p><b>Resolve + Auspex</b><br>vs Resolve + Intelligence; eye contact.</p>
+     <p>Use your own Skills and your Auspex, Presence, and Dominate.</p>
+    </div>
+   </div>
+  </div>
+  <div class="power-details" id="possession-details" hidden>
+   <div class="leap-strip"><strong>2 Rouse Checks</strong><strong>Until ended</strong></div>
+   <div class="leap-rules power-full">
+    <p><b>Eligible hosts.</b> Mortals only. A ghoul must already be Blood Bound to you.</p>
+    <p><b>Taking control.</b> Establish eye contact, then resolve a conflict of your Resolve + Auspex vs the victim’s Resolve + Intelligence. A total failure makes that victim immune to your further Possession attempts for the rest of the story.</p>
+    <p><b>Your body.</b> It falls into a torpor-like trance. You are unaware of its surroundings and physical condition. Aggravated damage to your own body immediately breaks the trance and ends Possession.</p>
+    <p><b>The host’s body.</b> You can act and travel as the host could, including experiencing sunlight, food, and physical sensations. The host bears the physical consequences of your actions.</p>
+    <p><b>Disciplines.</b> You can use Auspex, Presence, and Dominate through the host.</p>
+    <p><b>Skills and identity.</b> Use your own Skill ratings. You cannot read the host’s mind or automatically copy their mannerisms. To impersonate them, roll Manipulation + Performance vs Wits + Insight.</p>
+    <p><b>Daytime.</b> To continue into the day, make the normal roll to stay awake (Corebook, p. 219). Failure ends the power.</p>
+    <p><b>Injury to the host.</b> Whenever the host takes Aggravated damage, succeed at Resolve + Auspex, Difficulty 2 + damage taken, to retain control.</p>
+    <p><b>Death of the host.</b> You immediately suffer 3 Aggravated Willpower damage from the spiritual trauma.</p>
+    <p><b>Ending.</b> Possession lasts until ended voluntarily or involuntarily.</p>
+    <p><b>Stains.</b> The Storyteller should consider awarding Stains for this profound violation of the victim.</p>
+   </div>
+  </div>
+  <div class="power-actions"><button type="button" class="cursor-interaction" aria-expanded="false" aria-controls="possession-details">Full rules</button></div>
+  <footer><span>Art pending</span><span>Corebook, pp. 251–252</span></footer>
+ </article></div>
+</div>
+<style>
+
+#possession-card .leap-stage{padding:24px 12px;min-height:668px;display:flex;justify-content:center;align-items:center;box-sizing:border-box}
+#possession-card .leap-card{width:360px;max-width:100%;min-height:610px;box-sizing:border-box;background:#18191c;color:#eee9e2;border:1px solid #59504a;border-radius:14px;padding:12px;box-shadow:0 14px 32px #0005;display:flex;flex-direction:column;font-family:Arial,sans-serif;overflow:hidden}
+#possession-card header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;color:#d6c4b7;font-size:12px;letter-spacing:2px;border-bottom:1px solid #55423e}
+#possession-card .dots{color:#cb6669;letter-spacing:1px;white-space:nowrap}
+#possession-card .dots b{color:#82736b;font-weight:400}
+#possession-card .leap-title{padding:16px 10px 15px}
+#possession-card h2{font-family:Georgia,serif;font-size:32px;line-height:1.1;font-weight:400;margin:0 0 9px;letter-spacing:-.8px}
+#possession-card .leap-title>span{font-size:10px;letter-spacing:1.3px;color:#b7a69a}
+#possession-card .leap-art{height:202px;overflow:hidden;border-top:1px solid #51433d;border-bottom:3px solid #7d313a}
+#possession-card .leap-art img{width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block}
+#possession-card .leap-strip{display:flex;justify-content:space-between;gap:12px;padding:13px 10px;background:#252126;font-size:10px;letter-spacing:1px;color:#bbaaa1}
+#possession-card .leap-strip strong{display:block;color:#f0e8e0;font-size:14px;letter-spacing:0;font-weight:500;margin-top:5px}
+#possession-card .leap-rules{padding:17px 10px 14px;flex:1}
+#possession-card p{margin:0;font-size:14px;line-height:1.5}
+#possession-card .leap-flavor{font-family:Georgia,serif;font-style:italic;color:#c7bcb1}
+#possession-card .leap-distances{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+#possession-card .leap-distances>div{display:flex;flex-direction:column;gap:5px}
+#possession-card .leap-distances>div+div{border-left:1px solid #534039;padding-left:17px}
+#possession-card .leap-distances small{font-size:10px;letter-spacing:1.4px;color:#c58b8e}
+#possession-card .leap-distances strong{font-family:Georgia,serif;font-size:20px;font-weight:400;white-space:nowrap}
+#possession-card .leap-distances span{font-size:12px;color:#bbaea3}
+#possession-card .leap-key{color:#f1e9df}
+#possession-card footer{border-top:1px solid #51433d;padding:12px 10px 2px;display:flex;flex-direction:column;gap:6px;color:#ad9f95;font-size:10px;letter-spacing:.5px}
+#possession-card .leap-type .leap-title{padding:32px 10px 25px;border-bottom:3px solid #7d313a}
+#possession-card .leap-type h2{font-size:56px;margin:24px 0 0;line-height:.98}
+#possession-card .leap-type .leap-rules{padding-top:25px}
+#possession-card .leap-type .leap-distances{margin:30px 0}
+#possession-card .leap-type .leap-strip{margin-bottom:14px}
+@media(max-width:380px){#possession-card .leap-stage{padding:18px 4px}#possession-card .leap-card{padding:9px}#possession-card .leap-distances strong{font-size:18px}}
+#possession-card .leap-stage{padding:8px 4px;min-height:0}
+#possession-card .leap-title h2{margin-bottom:0}
+#possession-card .leap-strip strong{margin-top:0}
+#possession-card footer{flex-direction:row;justify-content:space-between;align-items:center;gap:6px;font-size:8px;letter-spacing:0;white-space:nowrap}
+
+#possession-card .power-front{display:flex;flex-direction:column;flex:1}
+#possession-card .art-pending{display:flex;align-items:center;justify-content:center;background:#211e23;color:#94858a;font:12px Arial,sans-serif;letter-spacing:1px}
+#possession-card .power-text{margin-top:14px}
+#possession-card .power-text p{margin-top:8px}
+#possession-card b{font-weight:500}
+#possession-card .power-actions{margin-top:auto;padding:0 10px 10px}
+#possession-card button{width:100%;min-height:44px;border:1px solid #66504c;background:#302327;color:#f0d9d6;border-radius:4px;font:13px Arial,sans-serif}
+#possession-card button:hover{background:#442a31}
+#possession-card button:focus-visible{outline:2px solid #dfb2b7;outline-offset:3px}
+#possession-card .power-full p{margin-bottom:14px}
+#possession-card [hidden]{display:none!important}
+
+</style>
+
+</template>
+<template id="template-blink"><div id="blink-card" class="viz-dotted-background">
+ <div class="leap-stage"><article class="leap-card" aria-label="Blink, Celerity 3">
+  <header><span>CELERITY</span><span class="dots" aria-label="Level 3 of 5">● ● ● <b>○ ○</b></span></header>
+  <div class="leap-title"><h2>Blink</h2></div>
+  <div class="power-front">
+   <div class="leap-art art-pending">Artwork pending</div>
+   <div class="leap-strip"><strong>1 Rouse Check</strong><strong>One turn</strong></div>
+   <div class="leap-rules">
+    <p class="leap-flavor">Close on a foe or escape in a blur of movement.</p>
+    <div class="power-text">
+     <p>Move <b>under 50 meters in a straight line</b> and still take an action this turn.</p>
+     <p>Hazardous terrain requires <b>Dexterity + Athletics</b>.</p>
+    </div>
+   </div>
+  </div>
+  <div class="power-details" id="blink-details" hidden>
+   <div class="leap-strip"><strong>1 Rouse Check</strong><strong>One turn</strong></div>
+   <div class="leap-rules power-full">
+    <p><b>Movement.</b> Cover any distance under 50 meters in a straight line toward a target. You still have time for an action, including an attack, during that turn.</p>
+    <p><b>Hazardous terrain.</b> Roll Dexterity + Athletics to avoid stumbling and stopping along the way.</p>
+    <p><b>Contested timing.</b> The Storyteller may call for other contests, particularly when racing someone to an object or an action.</p>
+    <p><b>Engagement.</b> When closing on an enemy, act as though you were already engaged with them at the beginning of the turn.</p>
+    <p><b>Example.</b> To reach an armed opponent across hazardous terrain before they fire, contest Dexterity + Athletics against their Dexterity + Firearms. Win: make your Brawl or Melee attack first. Lose: they shoot first, then you can attack.</p>
+   </div>
+  </div>
+  <div class="power-actions"><button type="button" class="cursor-interaction" aria-expanded="false" aria-controls="blink-details">Full rules</button></div>
+  <footer><span>Art pending</span><span>Corebook, p. 253</span></footer>
+ </article></div>
+</div>
+<style>
+
+#blink-card .leap-stage{padding:24px 12px;min-height:668px;display:flex;justify-content:center;align-items:center;box-sizing:border-box}
+#blink-card .leap-card{width:360px;max-width:100%;min-height:610px;box-sizing:border-box;background:#18191c;color:#eee9e2;border:1px solid #59504a;border-radius:14px;padding:12px;box-shadow:0 14px 32px #0005;display:flex;flex-direction:column;font-family:Arial,sans-serif;overflow:hidden}
+#blink-card header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;color:#d6c4b7;font-size:12px;letter-spacing:2px;border-bottom:1px solid #55423e}
+#blink-card .dots{color:#cb6669;letter-spacing:1px;white-space:nowrap}
+#blink-card .dots b{color:#82736b;font-weight:400}
+#blink-card .leap-title{padding:16px 10px 15px}
+#blink-card h2{font-family:Georgia,serif;font-size:32px;line-height:1.1;font-weight:400;margin:0 0 9px;letter-spacing:-.8px}
+#blink-card .leap-title>span{font-size:10px;letter-spacing:1.3px;color:#b7a69a}
+#blink-card .leap-art{height:202px;overflow:hidden;border-top:1px solid #51433d;border-bottom:3px solid #7d313a}
+#blink-card .leap-art img{width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block}
+#blink-card .leap-strip{display:flex;justify-content:space-between;gap:12px;padding:13px 10px;background:#252126;font-size:10px;letter-spacing:1px;color:#bbaaa1}
+#blink-card .leap-strip strong{display:block;color:#f0e8e0;font-size:14px;letter-spacing:0;font-weight:500;margin-top:5px}
+#blink-card .leap-rules{padding:17px 10px 14px;flex:1}
+#blink-card p{margin:0;font-size:14px;line-height:1.5}
+#blink-card .leap-flavor{font-family:Georgia,serif;font-style:italic;color:#c7bcb1}
+#blink-card .leap-distances{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+#blink-card .leap-distances>div{display:flex;flex-direction:column;gap:5px}
+#blink-card .leap-distances>div+div{border-left:1px solid #534039;padding-left:17px}
+#blink-card .leap-distances small{font-size:10px;letter-spacing:1.4px;color:#c58b8e}
+#blink-card .leap-distances strong{font-family:Georgia,serif;font-size:20px;font-weight:400;white-space:nowrap}
+#blink-card .leap-distances span{font-size:12px;color:#bbaea3}
+#blink-card .leap-key{color:#f1e9df}
+#blink-card footer{border-top:1px solid #51433d;padding:12px 10px 2px;display:flex;flex-direction:column;gap:6px;color:#ad9f95;font-size:10px;letter-spacing:.5px}
+#blink-card .leap-type .leap-title{padding:32px 10px 25px;border-bottom:3px solid #7d313a}
+#blink-card .leap-type h2{font-size:56px;margin:24px 0 0;line-height:.98}
+#blink-card .leap-type .leap-rules{padding-top:25px}
+#blink-card .leap-type .leap-distances{margin:30px 0}
+#blink-card .leap-type .leap-strip{margin-bottom:14px}
+@media(max-width:380px){#blink-card .leap-stage{padding:18px 4px}#blink-card .leap-card{padding:9px}#blink-card .leap-distances strong{font-size:18px}}
+#blink-card .leap-stage{padding:8px 4px;min-height:0}
+#blink-card .leap-title h2{margin-bottom:0}
+#blink-card .leap-strip strong{margin-top:0}
+#blink-card footer{flex-direction:row;justify-content:space-between;align-items:center;gap:6px;font-size:8px;letter-spacing:0;white-space:nowrap}
+
+#blink-card .power-front{display:flex;flex-direction:column;flex:1}
+#blink-card .art-pending{display:flex;align-items:center;justify-content:center;background:#211e23;color:#94858a;font:12px Arial,sans-serif;letter-spacing:1px}
+#blink-card .power-text{margin-top:14px}
+#blink-card .power-text p{margin-top:8px}
+#blink-card b{font-weight:500}
+#blink-card .power-actions{margin-top:auto;padding:0 10px 10px}
+#blink-card button{width:100%;min-height:44px;border:1px solid #66504c;background:#302327;color:#f0d9d6;border-radius:4px;font:13px Arial,sans-serif}
+#blink-card button:hover{background:#442a31}
+#blink-card button:focus-visible{outline:2px solid #dfb2b7;outline-offset:3px}
+#blink-card .power-full p{margin-bottom:14px}
+#blink-card [hidden]{display:none!important}
+
+</style>
+
+</template>
+<template id="template-feral-weapons"><div id="feral-weapons" class="viz-dotted-background">
+ <div class="leap-stage"><article class="leap-card" aria-label="Feral Weapons, Protean 2">
+  <header><span>PROTEAN</span><span class="dots" aria-label="Level 2 of 5">● ● <b>○ ○ ○</b></span></header>
+  <div class="leap-title"><h2>Feral Weapons</h2></div>
+  <div class="leap-art art-pending">Artwork pending</div>
+  <div class="leap-strip"><strong>1 Rouse Check</strong><strong>One scene</strong></div>
+  <div class="leap-rules">
+   <p class="leap-flavor">Extend your claws or fangs into monstrous natural weapons.</p>
+   <div class="power-text">
+    <p><b>+2 Brawl damage.</b></p>
+    <p>Deal <b>Aggravated Health damage</b> to mortals.</p>
+    <p>Superficial damage from these weapons <b>is not halved</b>.</p>
+    <p>No activation Skill roll required.</p>
+   </div>
+  </div>
+  <footer><span>Art pending</span><span>Corebook, p. 270</span></footer>
+ </article></div>
+</div>
+<style>
+
+#feral-weapons .leap-stage{padding:24px 12px;min-height:668px;display:flex;justify-content:center;align-items:center;box-sizing:border-box}
+#feral-weapons .leap-card{width:360px;max-width:100%;min-height:610px;box-sizing:border-box;background:#18191c;color:#eee9e2;border:1px solid #59504a;border-radius:14px;padding:12px;box-shadow:0 14px 32px #0005;display:flex;flex-direction:column;font-family:Arial,sans-serif;overflow:hidden}
+#feral-weapons header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;color:#d6c4b7;font-size:12px;letter-spacing:2px;border-bottom:1px solid #55423e}
+#feral-weapons .dots{color:#cb6669;letter-spacing:1px;white-space:nowrap}
+#feral-weapons .dots b{color:#82736b;font-weight:400}
+#feral-weapons .leap-title{padding:16px 10px 15px}
+#feral-weapons h2{font-family:Georgia,serif;font-size:32px;line-height:1.1;font-weight:400;margin:0 0 9px;letter-spacing:-.8px}
+#feral-weapons .leap-title>span{font-size:10px;letter-spacing:1.3px;color:#b7a69a}
+#feral-weapons .leap-art{height:202px;overflow:hidden;border-top:1px solid #51433d;border-bottom:3px solid #7d313a}
+#feral-weapons .leap-art img{width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block}
+#feral-weapons .leap-strip{display:flex;justify-content:space-between;gap:12px;padding:13px 10px;background:#252126;font-size:10px;letter-spacing:1px;color:#bbaaa1}
+#feral-weapons .leap-strip strong{display:block;color:#f0e8e0;font-size:14px;letter-spacing:0;font-weight:500;margin-top:5px}
+#feral-weapons .leap-rules{padding:17px 10px 14px;flex:1}
+#feral-weapons p{margin:0;font-size:14px;line-height:1.5}
+#feral-weapons .leap-flavor{font-family:Georgia,serif;font-style:italic;color:#c7bcb1}
+#feral-weapons .leap-distances{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+#feral-weapons .leap-distances>div{display:flex;flex-direction:column;gap:5px}
+#feral-weapons .leap-distances>div+div{border-left:1px solid #534039;padding-left:17px}
+#feral-weapons .leap-distances small{font-size:10px;letter-spacing:1.4px;color:#c58b8e}
+#feral-weapons .leap-distances strong{font-family:Georgia,serif;font-size:20px;font-weight:400;white-space:nowrap}
+#feral-weapons .leap-distances span{font-size:12px;color:#bbaea3}
+#feral-weapons .leap-key{color:#f1e9df}
+#feral-weapons footer{border-top:1px solid #51433d;padding:12px 10px 2px;display:flex;flex-direction:column;gap:6px;color:#ad9f95;font-size:10px;letter-spacing:.5px}
+#feral-weapons .leap-type .leap-title{padding:32px 10px 25px;border-bottom:3px solid #7d313a}
+#feral-weapons .leap-type h2{font-size:56px;margin:24px 0 0;line-height:.98}
+#feral-weapons .leap-type .leap-rules{padding-top:25px}
+#feral-weapons .leap-type .leap-distances{margin:30px 0}
+#feral-weapons .leap-type .leap-strip{margin-bottom:14px}
+@media(max-width:380px){#feral-weapons .leap-stage{padding:18px 4px}#feral-weapons .leap-card{padding:9px}#feral-weapons .leap-distances strong{font-size:18px}}
+#feral-weapons .leap-stage{padding:8px 4px;min-height:0}
+#feral-weapons .leap-title h2{margin-bottom:0}
+#feral-weapons .leap-strip strong{margin-top:0}
+#feral-weapons footer{flex-direction:row;justify-content:space-between;align-items:center;gap:6px;font-size:8px;letter-spacing:0;white-space:nowrap}
+
+#feral-weapons .power-front{display:flex;flex-direction:column;flex:1}
+#feral-weapons .art-pending{display:flex;align-items:center;justify-content:center;background:#211e23;color:#94858a;font:12px Arial,sans-serif;letter-spacing:1px}
+#feral-weapons .power-text{margin-top:14px}
+#feral-weapons .power-text p{margin-top:8px}
+#feral-weapons b{font-weight:500}
+#feral-weapons .power-actions{margin-top:auto;padding:0 10px 10px}
+#feral-weapons button{width:100%;min-height:44px;border:1px solid #66504c;background:#302327;color:#f0d9d6;border-radius:4px;font:13px Arial,sans-serif}
+#feral-weapons button:hover{background:#442a31}
+#feral-weapons button:focus-visible{outline:2px solid #dfb2b7;outline-offset:3px}
+#feral-weapons .power-full p{margin-bottom:14px}
+#feral-weapons [hidden]{display:none!important}
+
+</style>
+</template>
+<template id="template-craft-bloodstone"><div id="craft-bloodstone" class="viz-dotted-background">
+ <div class="leap-stage"><article class="leap-card" aria-label="Craft Bloodstone, level 1 Blood Sorcery ritual">
+  <header><span>BLOOD SORCERY</span><span class="dots" aria-label="Level 1 of 5">● <b>○ ○ ○ ○</b></span></header>
+  <div class="leap-title"><h2>Craft Bloodstone</h2><span>RITUAL</span></div>
+  <div class="power-front">
+   <div class="leap-art art-pending">Artwork pending</div>
+   <div class="leap-strip"><strong>1 Rouse Check</strong><strong>Up to one week</strong></div>
+   <div class="leap-rules">
+    <p class="leap-flavor">Create a blood-attuned stone that serves as a supernatural tracker.</p>
+    <div class="power-text">
+     <p>Sense its <b>direction and distance</b>.</p>
+     <p>Prepare over <b>three nights</b>. Track up to <b>Resolve</b> stones at once.</p>
+    </div>
+   </div>
+  </div>
+  <div class="power-details" id="bloodstone-details" hidden>
+   <div class="leap-strip"><strong>1 Rouse Check</strong><strong>Up to one week</strong></div>
+   <div class="leap-rules power-full">
+    <p><b>Ingredients.</b> A pebble of iron ore or a small magnet, plus one liter of blood from any source in a silver bowl.</p>
+    <p><b>Process.</b> Add your own Blood to the bowl. Chant over it for one hour, repeating the chant on each of the next two nights.</p>
+    <p><b>Transformation.</b> The pebble or magnet absorbs the blood over those three nights. On successful completion, the remaining liquid appears translucent.</p>
+    <p><b>Roll.</b> At the end of the third night, roll Intelligence + Blood Sorcery, Difficulty 2.</p>
+    <p><b>Win.</b> Your mind becomes attuned to the Bloodstone. You can unerringly sense its direction and distance.</p>
+    <p><b>Duration.</b> Until the stone is destroyed or one week has passed, whichever happens first.</p>
+    <p><b>Limit.</b> You can maintain and track a number of Bloodstones up to your Resolve.</p>
+   </div>
+  </div>
+  <div class="power-actions"><button type="button" class="cursor-interaction" aria-expanded="false" aria-controls="bloodstone-details">Full rules</button></div>
+  <footer><span>Art pending</span><span>Corebook, p. 276</span></footer>
+ </article></div>
+</div>
+<style>
+
+#craft-bloodstone .leap-stage{padding:24px 12px;min-height:668px;display:flex;justify-content:center;align-items:center;box-sizing:border-box}
+#craft-bloodstone .leap-card{width:360px;max-width:100%;min-height:610px;box-sizing:border-box;background:#18191c;color:#eee9e2;border:1px solid #59504a;border-radius:14px;padding:12px;box-shadow:0 14px 32px #0005;display:flex;flex-direction:column;font-family:Arial,sans-serif;overflow:hidden}
+#craft-bloodstone header{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;color:#d6c4b7;font-size:12px;letter-spacing:2px;border-bottom:1px solid #55423e}
+#craft-bloodstone .dots{color:#cb6669;letter-spacing:1px;white-space:nowrap}
+#craft-bloodstone .dots b{color:#82736b;font-weight:400}
+#craft-bloodstone .leap-title{padding:16px 10px 15px}
+#craft-bloodstone h2{font-family:Georgia,serif;font-size:32px;line-height:1.1;font-weight:400;margin:0 0 9px;letter-spacing:-.8px}
+#craft-bloodstone .leap-title>span{font-size:10px;letter-spacing:1.3px;color:#b7a69a}
+#craft-bloodstone .leap-art{height:202px;overflow:hidden;border-top:1px solid #51433d;border-bottom:3px solid #7d313a}
+#craft-bloodstone .leap-art img{width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block}
+#craft-bloodstone .leap-strip{display:flex;justify-content:space-between;gap:12px;padding:13px 10px;background:#252126;font-size:10px;letter-spacing:1px;color:#bbaaa1}
+#craft-bloodstone .leap-strip strong{display:block;color:#f0e8e0;font-size:14px;letter-spacing:0;font-weight:500;margin-top:5px}
+#craft-bloodstone .leap-rules{padding:17px 10px 14px;flex:1}
+#craft-bloodstone p{margin:0;font-size:14px;line-height:1.5}
+#craft-bloodstone .leap-flavor{font-family:Georgia,serif;font-style:italic;color:#c7bcb1}
+#craft-bloodstone .leap-distances{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+#craft-bloodstone .leap-distances>div{display:flex;flex-direction:column;gap:5px}
+#craft-bloodstone .leap-distances>div+div{border-left:1px solid #534039;padding-left:17px}
+#craft-bloodstone .leap-distances small{font-size:10px;letter-spacing:1.4px;color:#c58b8e}
+#craft-bloodstone .leap-distances strong{font-family:Georgia,serif;font-size:20px;font-weight:400;white-space:nowrap}
+#craft-bloodstone .leap-distances span{font-size:12px;color:#bbaea3}
+#craft-bloodstone .leap-key{color:#f1e9df}
+#craft-bloodstone footer{border-top:1px solid #51433d;padding:12px 10px 2px;display:flex;flex-direction:column;gap:6px;color:#ad9f95;font-size:10px;letter-spacing:.5px}
+#craft-bloodstone .leap-type .leap-title{padding:32px 10px 25px;border-bottom:3px solid #7d313a}
+#craft-bloodstone .leap-type h2{font-size:56px;margin:24px 0 0;line-height:.98}
+#craft-bloodstone .leap-type .leap-rules{padding-top:25px}
+#craft-bloodstone .leap-type .leap-distances{margin:30px 0}
+#craft-bloodstone .leap-type .leap-strip{margin-bottom:14px}
+@media(max-width:380px){#craft-bloodstone .leap-stage{padding:18px 4px}#craft-bloodstone .leap-card{padding:9px}#craft-bloodstone .leap-distances strong{font-size:18px}}
+#craft-bloodstone .leap-stage{padding:8px 4px;min-height:0}
+#craft-bloodstone .leap-title h2{margin-bottom:0}
+#craft-bloodstone .leap-strip strong{margin-top:0}
+#craft-bloodstone footer{flex-direction:row;justify-content:space-between;align-items:center;gap:6px;font-size:8px;letter-spacing:0;white-space:nowrap}
+
+#craft-bloodstone .power-front{display:flex;flex-direction:column;flex:1}
+#craft-bloodstone .art-pending{display:flex;align-items:center;justify-content:center;background:#211e23;color:#94858a;font:12px Arial,sans-serif;letter-spacing:1px}
+#craft-bloodstone .power-text{margin-top:14px}
+#craft-bloodstone .power-text p{margin-top:8px}
+#craft-bloodstone b{font-weight:500}
+#craft-bloodstone .power-actions{margin-top:auto;padding:0 10px 10px}
+#craft-bloodstone button{width:100%;min-height:44px;border:1px solid #66504c;background:#302327;color:#f0d9d6;border-radius:4px;font:13px Arial,sans-serif}
+#craft-bloodstone button:hover{background:#442a31}
+#craft-bloodstone button:focus-visible{outline:2px solid #dfb2b7;outline-offset:3px}
+#craft-bloodstone .power-full p{margin-bottom:14px}
+#craft-bloodstone [hidden]{display:none!important}
+
+</style>
+
+</template>
+<script>
+const cardMetadata = [{"id": "soaring-leap", "name": "Soaring Leap", "discipline": "Potence", "level": 1, "kind": "Power", "source": "Corebook, p. 264"}, {"id": "unliving-hive", "name": "Unliving Hive", "discipline": "Animalism", "level": 3, "kind": "Power", "source": "Corebook, p. 246\u2013247"}, {"id": "blood-walk", "name": "Blood Walk", "discipline": "Blood Sorcery", "level": 1, "kind": "Ritual", "source": "Corebook, p. 276"}, {"id": "lethal-body", "name": "Lethal Body", "discipline": "Potence", "level": 1, "kind": "Power", "source": "Corebook, p. 264"}, {"id": "eyes-of-the-beast", "name": "Eyes of the Beast", "discipline": "Protean", "level": 1, "kind": "Power", "source": "Corebook, p. 269"}, {"id": "clinging-of-the-insect", "name": "Clinging of the Insect", "discipline": "Blood Sorcery", "level": 1, "kind": "Ritual", "source": "Corebook, p. 276"}, {"id": "extinguish-vitae", "name": "Extinguish Vitae", "discipline": "Blood Sorcery", "level": 2, "kind": "Power", "source": "Corebook, p. 273"}, {"id": "forgetful-mind", "name": "The Forgetful Mind", "discipline": "Dominate", "level": 3, "kind": "Power", "source": "Corebook, p. 257"}, {"id": "possession", "name": "Possession", "discipline": "Auspex", "level": 5, "kind": "Power", "source": "Corebook, p. 251\u2013252"}, {"id": "blink", "name": "Blink", "discipline": "Celerity", "level": 3, "kind": "Power", "source": "Corebook, p. 253"}, {"id": "feral-weapons", "name": "Feral Weapons", "discipline": "Protean", "level": 2, "kind": "Power", "source": "Corebook, p. 270"}, {"id": "craft-bloodstone", "name": "Craft Bloodstone", "discipline": "Blood Sorcery", "level": 1, "kind": "Ritual", "source": "Corebook, p. 276"}];
+const $=id=>document.getElementById(id);
+const catalog=$('catalog'),dialog=$('rules');
+let selectedCard=null;
+let saved=new Set();
+try{const value=JSON.parse(localStorage.getItem('vtm-card-favorites-v1')||'[]');if(Array.isArray(value))saved=new Set(value.filter(v=>typeof v==='string'));}catch{}
+const data=cardMetadata.map(meta=>{const template=$('template-'+meta.id);const content=template.content.cloneNode(true);content.querySelectorAll('style,script').forEach(n=>n.remove());const search=content.textContent.toLowerCase();return {...meta,template,search};}).sort((a,b)=>a.name.localeCompare(b.name));
+for(const name of [...new Set(data.map(d=>d.discipline))].sort()){const o=document.createElement('option');o.textContent=name;o.value=name;$('discipline').append(o);}
+function save(){try{localStorage.setItem('vtm-card-favorites-v1',JSON.stringify([...saved]));}catch{}}
+function showRules(card){const dom=card.template.content.cloneNode(true);const details=dom.querySelector('.power-details,#blood-details,#hive-details,#insect-details');$('rules-title').textContent=card.name;$('rules-sub').textContent=card.discipline+' · '+card.kind+' · Level '+card.level;$('rules-content').replaceChildren(...[...details.children].map(n=>n.cloneNode(true)));$('rules-source').textContent=card.source;dialog.showModal();dialog.scrollTop=0;}
+function render(){const q=$('search').value.trim().toLowerCase(),disc=$('discipline').value,kind=$('kind').value,level=$('level').value,fav=$('favorites').checked;
+ const found=data.filter(c=>(!selectedCard||c.id===selectedCard)&&(!q||(c.name+' '+c.discipline+' '+c.search).toLowerCase().includes(q))&&(!disc||c.discipline===disc)&&(!kind||c.kind===kind)&&(!level||c.level===Number(level))&&(!fav||saved.has(c.id)));
+ catalog.replaceChildren();$('count').textContent=found.length+' of '+data.length+' cards';const filters=[disc,kind,level&&'Level '+level,fav&&'Saved'].filter(Boolean);$('filter-summary').textContent=filters.length?'Filters · '+filters.join(' · '):'Filters';
+ for(const card of found){const entry=document.createElement('section');entry.className='entry';entry.setAttribute('aria-label',card.name);const bar=document.createElement('div');bar.className='entry-bar';const type=document.createElement('span');type.textContent=card.kind.toUpperCase();const favorite=document.createElement('button');favorite.type='button';favorite.className='favorite';const update=()=>{favorite.textContent=saved.has(card.id)?'★ Saved':'☆ Save';favorite.setAttribute('aria-pressed',String(saved.has(card.id)));favorite.setAttribute('aria-label',(saved.has(card.id)?'Unsave ':'Save ')+card.name);};update();favorite.addEventListener('click',()=>{if(saved.has(card.id))saved.delete(card.id);else saved.add(card.id);save();if($('favorites').checked)render();else update();});bar.append(type,favorite);entry.append(bar);const fragment=card.template.content.cloneNode(true);const button=fragment.querySelector('article button');if(button){button.removeAttribute('id');button.removeAttribute('aria-controls');button.removeAttribute('aria-expanded');button.setAttribute('aria-haspopup','dialog');button.textContent='Full rules';button.addEventListener('click',()=>showRules(card));}fragment.querySelectorAll('.power-details,#blood-details,#hive-details,#insect-details').forEach(n=>n.remove());entry.append(fragment);catalog.append(entry);}
+ if(!found.length){const empty=document.createElement('div');empty.className='empty';const h=document.createElement('h2');h.textContent='No matching cards';const p=document.createElement('p');p.textContent='Try a different search or reset the filters.';empty.append(h,p);catalog.append(empty);}
+}
+for(const id of ['search','discipline','kind','level','favorites'])$(id).addEventListener(id==='search'?'input':'change',render);
+$('reset').addEventListener('click',()=>{$('search').value='';$('discipline').value='';$('kind').value='';$('level').value='';$('favorites').checked=false;render();});
+$('close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
+render();
+</script>
+<script>const browse=document.createElement('main');browse.id='browse';catalog.before(browse);
+const back=document.createElement('a');back.className='back-link';back.textContent='‹ Reference';document.querySelector('.app-head').prepend(back);
+document.querySelector('.app-brand h1').textContent='VTM Reference';
+document.querySelector('.app-brand span').textContent='FIFTH EDITION';
+document.querySelector('.app-head p').textContent='Disciplines, traits, and the rules of undeath.';
+document.querySelector('.app-footer').innerHTML='v0.2.0 · 12 prepared cards · Artwork pending<br><span id="offline-status">Connect online once to enable offline access.</span>';
+function link(title,subtitle,href){const a=document.createElement('a');a.className='browse-link';a.href=href;const t=document.createElement('strong');t.textContent=title;const s=document.createElement('span');s.textContent=subtitle;a.append(t,s);return a;}
+function heading(text){const h=document.createElement('h2');h.textContent=text;browse.append(h);}
+function route(){
+ if(dialog.open)dialog.close();
+ browse.replaceChildren();selectedCard=null;
+ catalog.hidden=true;browse.hidden=false;document.querySelector('.result-line').hidden=true;
+ const parts=location.hash.slice(1).split('/');let name='';try{name=decodeURIComponent(parts[1]||'');}catch{}
+ back.hidden=false;
+ if(parts[0]==='card'){
+  const card=data.find(c=>c.id===name);
+  if(card){selectedCard=card.id;$('search').value='';$('discipline').value='';$('kind').value='';$('level').value='';$('favorites').checked=false;render();catalog.hidden=false;browse.hidden=true;back.href='#discipline/'+encodeURIComponent(card.discipline);back.textContent='‹ '+card.discipline;}
+  else{heading('Card not found');browse.append(link('Disciplines','Browse the available cards','#disciplines'));back.href='#';back.textContent='‹ Reference';}
+ }else if(parts[0]==='discipline'){
+  back.href='#disciplines';back.textContent='‹ Disciplines';heading(name);
+  const cards=data.filter(c=>c.discipline===name).sort((a,b)=>a.level-b.level||a.name.localeCompare(b.name));
+  if(!cards.length)browse.append(link('No prepared cards','Return to Disciplines','#disciplines'));
+  for(const level of [...new Set(cards.map(c=>c.level))]){const h=document.createElement('h3');h.textContent='●'.repeat(level)+'○'.repeat(5-level);h.setAttribute('aria-label','Level '+level);browse.append(h);for(const c of cards.filter(c=>c.level===level))browse.append(link(c.name,c.kind,'#card/'+c.id));}
+ }else if(parts[0]==='disciplines'){
+  back.href='#';back.textContent='‹ Reference';heading('Disciplines');
+  const note=document.createElement('p');note.className='browse-note';note.textContent='Prepared disciplines · more entries will be added.';browse.append(note);
+  for(const d of [...new Set(data.map(c=>c.discipline))].sort()){const count=data.filter(c=>c.discipline===d).length;browse.append(link(d,count+' cards','#discipline/'+encodeURIComponent(d)));}
+ }else{
+  back.hidden=true;heading('Reference');browse.append(link('Disciplines','Powers & rituals · 12 cards','#disciplines'));
+  for(const [title,desc] of [['Characteristics','Attributes, Humanity & ratings'],['Predator Types','Hunting styles & traits'],['Bloodlines','Lineages & their distinctions']]){const row=document.createElement('div');row.className='browse-link planned';const t=document.createElement('strong');t.textContent=title;const s=document.createElement('span');s.textContent=desc+' · Coming later';row.append(t,s);browse.append(row);}
+ }
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);route();
+if('serviceWorker' in navigator && location.protocol!=='file:'){
+ navigator.serviceWorker.register('./service-worker.js',{scope:'./'}).then(()=>navigator.serviceWorker.ready).then(()=>{$('offline-status').textContent='Ready offline';}).catch(()=>{$('offline-status').textContent='Offline setup unavailable. Reopen online to retry.';});
+}
+</script></body>
+</html>
