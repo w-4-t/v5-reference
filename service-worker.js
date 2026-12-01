@@ -1,5 +1,5 @@
 const PREFIX='vtm-v5-reference-';
-const CACHE=PREFIX+'0.2.0';
+const CACHE=PREFIX+'0.3.0';
 const ROOT=new URL('./',self.location.href);
 const SHELL=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL.map(p=>new URL(p,ROOT).href))).then(()=>self.skipWaiting())));
